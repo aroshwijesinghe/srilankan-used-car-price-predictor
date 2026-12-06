@@ -17,5 +17,4 @@ Trained stacking / ensemble artifact for predicting used-car listing prices in L
 - `preprocessor.joblib` — standalone preprocessor copy
 
 **Dataset:** [AroshN/sri-lanka-used-car-listings](https://huggingface.co/datasets/AroshN/sri-lanka-used-car-listings)  
-**Live demo:** https://sri-lanka-used-car-price-predictor.streamlit.app/  
-**GitHub:** https://github.com/aroshwijesinghe/srilankan-used-car-price-predictor
+**Demo:** [AroshN/sri-lanka-used-car-price-predictor](https://huggingface.co/spaces/AroshN/sri-lanka-used-car-price-predictor)
