@@ -158,9 +158,34 @@ def publish_dataset(api: HfApi, token: str) -> str:
     return url
 
 
-def publish_space(api: HfApi, token: str) -> str:
+def publish_space(api: HfApi, token: str) -> str | None:
+    """Docker Spaces currently require HF PRO on free accounts."""
+    from huggingface_hub.errors import HfHubHTTPError
+
     stage_space()
-    create_repo(SPACE_REPO, repo_type="space", exist_ok=True, private=False, token=token, space_sdk="docker")
+    try:
+        create_repo(
+            SPACE_REPO,
+            repo_type="space",
+            exist_ok=True,
+            private=False,
+            token=token,
+            space_sdk="docker",
+        )
+    except HfHubHTTPError as exc:
+        status = getattr(getattr(exc, "response", None), "status_code", None)
+        if status == 402:
+            print(
+                "Space skipped: Docker Spaces need Hugging Face PRO "
+                "(https://huggingface.co/pro)."
+            )
+            print(
+                "Use the free Streamlit Cloud app instead: "
+                "https://sri-lanka-used-car-price-predictor.streamlit.app/"
+            )
+            return None
+        raise
+
     upload_folder(
         folder_path=str(SPACE_STAGING),
         repo_id=SPACE_REPO,
@@ -235,8 +260,9 @@ def main() -> None:
 
     print("\n=== DONE ===")
     print(f"Dataset: {dataset_url}")
-    print(f"Space:   {space_url}")
+    print(f"Space:   {space_url or 'skipped (HF PRO required for Docker Spaces)'}")
     print(f"Model:   {model_url}")
+    print("Streamlit: https://sri-lanka-used-car-price-predictor.streamlit.app/")
 
 
 if __name__ == "__main__":
