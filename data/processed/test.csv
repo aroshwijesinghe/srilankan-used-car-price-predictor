@@ -1,0 +1,640 @@
+year_of_manufacture,engine_cc,mileage_km,vehicle_age,brand,model,fuel_type,transmission,condition,district,air_conditioning,power_steering,power_mirror,power_window,price_lkr
+2020,1200,33683,5,Suzuki,Swift,Petrol,Automatic,Reconditioned,Colombo,Available,Available,Available,Available,4345000
+2008,1500,196189,17,Toyota,Axio,Petrol,Automatic,Reconditioned,Galle,Available,Available,Not Available,Available,1633000
+2018,1500,77862,7,Honda,Grace,Petrol,Automatic,Used,Ratnapura,Available,Available,Available,Not Available,3745000
+2016,1500,110758,9,Toyota,Corolla,Hybrid,Automatic,Used,Galle,Available,Available,Available,Available,3736000
+2021,1800,56339,4,Honda,Civic,Hybrid,Automatic,Used,Hambantota,Available,Available,Available,Available,6175000
+2014,2000,136337,11,Mitsubishi,Outlander,Petrol,Automatic,Used,Gampaha,Available,Available,Available,Not Available,4973000
+2021,1200,33553,4,Nissan,Note,Petrol,Automatic,Used,Matara,Available,Not Available,Available,Available,3418000
+2019,1500,43848,6,Toyota,Axio,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Available,6010000
+2013,1800,77985,12,Honda,Civic,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Available,4289000
+2010,1500,181150,15,Honda,Grace,Hybrid,Automatic,Used,Colombo,Available,Available,Not Available,Available,2173000
+2019,1200,113933,6,Nissan,Note,Hybrid,Automatic,Used,Colombo,Available,Available,Not Available,Available,3893000
+2022,660,43422,3,Suzuki,Hustler,Petrol,Manual,Used,Negombo,Available,Available,Available,Available,3740000
+2017,1500,94924,8,Honda,Vezel,Petrol,Automatic,Used,Negombo,Available,Available,Available,Available,5912000
+2009,2000,215010,16,Mitsubishi,Outlander,Petrol,Automatic,Used,Kalutara,Available,Available,Available,Available,2275000
+2008,1500,176250,17,Mitsubishi,Xpander,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,2870000
+2018,1200,37780,7,Nissan,Note,Petrol,Automatic,Used,Anuradhapura,Available,Available,Available,Available,3509000
+2008,2800,205623,17,Toyota,Hilux,Diesel,Automatic,Reconditioned,Negombo,Available,Available,Available,Available,5350000
+2022,660,8708,3,Suzuki,Wagon R,Hybrid,Automatic,Used,Gampaha,Available,Available,Available,Available,4182000
+2015,1500,120478,10,MG,ZS,Petrol,Tiptronic,Used,Badulla,Available,Available,Available,Available,3028000
+2017,660,159501,8,Suzuki,Wagon R,Hybrid,Automatic,Used,Galle,Available,Available,Available,Available,1800000
+2024,1200,7457,1,Mitsubishi,Attrage,Petrol,Manual,Reconditioned,Negombo,Available,Available,Available,Available,3682000
+2021,1000,58006,4,Toyota,Vitz,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,4454000
+2018,2000,74091,7,Honda,CR-V,Hybrid,Automatic,Used,Kurunegala,Not Available,Available,Not Available,Available,8094000
+2008,1800,216187,17,Toyota,CHR,Petrol,Manual,Used,Kandy,Not Available,Available,Not Available,Not Available,1899000
+2023,1500,29829,2,Honda,City,Petrol,Manual,Used,Colombo,Available,Available,Available,Available,4985000
+2016,1300,146411,9,Honda,Fit,Hybrid,Tiptronic,Used,Kurunegala,Available,Available,Not Available,Available,2383000
+2012,1000,210583,13,Micro,Trend,Petrol,Manual,Used,Colombo,Available,Available,Available,Available,800000
+2009,1200,162229,16,Suzuki,Swift,Petrol,Automatic,Used,Gampaha,Available,Available,Available,Available,1319000
+2009,1300,121886,16,Honda,Fit,Hybrid,Automatic,Used,Kandy,Available,Available,Available,Available,1269000
+2022,1000,38338,3,Toyota,Raize,Petrol,Automatic,Used,Kurunegala,Available,Available,Available,Available,6694000
+2022,2800,51943,3,Toyota,Hilux,Diesel,Automatic,Used,Nuwara Eliya,Available,Available,Available,Available,14394000
+2021,1800,38276,4,Toyota,Prius,Hybrid,Automatic,Used,Galle,Available,Available,Not Available,Available,6827000
+2021,660,42702,4,Suzuki,Every,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,2960000
+2022,1500,23411,3,Mitsubishi,Lancer,Petrol,Automatic,Used,Negombo,Available,Available,Available,Available,3934000
+2012,1500,88165,13,Toyota,Aqua,Hybrid,Automatic,Used,Gampaha,Available,Not Available,Available,Not Available,2341000
+2012,660,108921,13,Suzuki,Every,Petrol,Automatic,Used,Kalutara,Available,Available,Available,Available,1274000
+2020,0,33986,5,MG,ZSEV,Electric,Automatic,Used,Kalutara,Available,Available,Available,Not Available,6295000
+2014,2000,130694,11,Honda,CR-V,Hybrid,Automatic,Used,Gampaha,Available,Available,Available,Available,6522000
+2012,1500,46306,13,Nissan,Sunny,Petrol,Automatic,Reconditioned,Colombo,Available,Available,Available,Not Available,2292000
+2010,3200,184262,15,Mitsubishi,Montero,Diesel,Automatic,Used,Kalutara,Available,Available,Not Available,Available,5120000
+2014,1200,109453,11,Nissan,Note,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Available,3305000
+2014,1000,215973,11,Micro,Trend,Petrol,Automatic,Used,Gampaha,Available,Available,Not Available,Not Available,826000
+2022,660,55907,3,Suzuki,Spacia,Hybrid,Automatic,Used,Negombo,Available,Available,Not Available,Available,3964000
+2013,1000,84839,12,Micro,VXI,Petrol,Automatic,Used,Kandy,Available,Not Available,Not Available,Available,859000
+2012,1800,150566,13,Toyota,Prius,Hybrid,Automatic,Used,Galle,Not Available,Available,Available,Not Available,3153000
+2018,1200,41308,7,Nissan,Note,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Available,4489000
+2024,1500,17924,1,Honda,Grace,Petrol,Automatic,Used,Colombo,Not Available,Available,Available,Available,7680000
+2010,1500,258120,15,Toyota,Premio,Petrol,Automatic,Used,Colombo,Available,Not Available,Available,Available,1812000
+2018,2000,78443,7,Nissan,X-Trail,Petrol,Automatic,Reconditioned,Kalutara,Available,Available,Available,Available,8227000
+2018,1600,103853,7,Hyundai,Elantra,Petrol,Manual,Reconditioned,Kandy,Available,Available,Available,Available,3170000
+2008,660,119929,17,Suzuki,Spacia,Hybrid,Automatic,Used,Kalutara,Not Available,Not Available,Available,Available,1322000
+2018,2000,100057,7,BMW,X1,Petrol,Manual,Used,Gampaha,Not Available,Available,Available,Available,10084000
+2016,1800,94652,9,Toyota,Prius,Hybrid,Automatic,Used,Gampaha,Available,Available,Available,Available,4826000
+2009,1200,191449,16,Hyundai,i10,Petrol,Manual,Used,Gampaha,Available,Available,Not Available,Available,800000
+2011,1800,106128,14,Honda,Civic,Petrol,Automatic,Used,Gampaha,Available,Not Available,Not Available,Available,2493000
+2021,1500,59885,4,Toyota,Corolla,Hybrid,Tiptronic,Used,Colombo,Available,Available,Available,Available,6654000
+2010,1200,176835,15,Nissan,Note,Hybrid,Tiptronic,Used,Kurunegala,Available,Available,Available,Available,1290000
+2023,1200,1866,2,Suzuki,Swift,Petrol,Automatic,Brand New,Matara,Available,Available,Available,Available,6215000
+2024,0,21060,1,Nissan,Leaf,Electric,Automatic,Used,Colombo,Available,Available,Not Available,Available,7131000
+2020,1500,87895,5,MG,HS,Petrol,Automatic,Used,Matara,Available,Available,Available,Not Available,6045000
+2017,1500,94075,8,MG,ZS,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,5298000
+2012,1500,97267,13,Toyota,Corolla,Hybrid,Automatic,Used,Matara,Available,Available,Available,Not Available,2587000
+2017,1500,121558,8,Toyota,Premio,Petrol,Automatic,Used,Batticaloa,Available,Available,Available,Available,4035000
+2018,660,57905,7,Suzuki,Wagon R,Hybrid,Tiptronic,Used,Colombo,Available,Available,Available,Available,3092000
+2015,1000,156692,10,Micro,VXI,Petrol,Automatic,Used,Kalutara,Available,Available,Not Available,Not Available,957000
+2020,1800,51897,5,Toyota,CHR,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,10248000
+2016,2000,99726,9,Mitsubishi,Outlander,Petrol,Automatic,Used,Kandy,Available,Available,Not Available,Available,6491000
+2018,1500,78592,7,Nissan,Sunny,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,2838000
+2009,1500,80115,16,Honda,Vezel,Hybrid,Automatic,Used,Colombo,Available,Not Available,Not Available,Available,3901000
+2020,1500,66510,5,Honda,Grace,Hybrid,Automatic,Used,Matara,Available,Available,Available,Available,4696000
+2018,1200,117137,7,Mitsubishi,Attrage,Petrol,Automatic,Used,Colombo,Available,Available,Not Available,Available,2783000
+2009,1500,191719,16,Toyota,Aqua,Hybrid,Automatic,Used,Colombo,Available,Not Available,Available,Available,2041000
+2023,1200,2165,2,Nissan,Note,Hybrid,Automatic,Brand New,Gampaha,Available,Available,Available,Not Available,8312000
+2010,1500,207549,15,Honda,City,Petrol,Automatic,Used,Colombo,Not Available,Not Available,Not Available,Not Available,1621000
+2016,0,88712,9,MG,ZSEV,Electric,Automatic,Used,Gampaha,Available,Not Available,Not Available,Available,5256000
+2019,1200,47847,6,Nissan,March,Petrol,Tiptronic,Used,Kurunegala,Available,Available,Not Available,Not Available,1946000
+2010,1500,212740,15,Honda,Grace,Petrol,Manual,Used,Colombo,Available,Available,Available,Available,1567000
+2015,1500,113161,10,Honda,Vezel,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Available,5618000
+2023,1500,1184,2,Mitsubishi,Xpander,Petrol,Automatic,Brand New,Matara,Available,Available,Available,Available,11983000
+2009,0,215087,16,Hyundai,Kona,Electric,Automatic,Used,Kalutara,Available,Available,Available,Not Available,1861000
+2022,0,35912,3,Nissan,Leaf,Electric,Automatic,Used,Kurunegala,Available,Available,Available,Available,5517000
+2023,1800,687,2,Honda,Civic,Hybrid,Automatic,Brand New,Matara,Available,Available,Not Available,Available,10821000
+2022,1800,23977,3,Toyota,Prius,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Available,9462000
+2022,1800,28662,3,Honda,Civic,Hybrid,Automatic,Used,Galle,Available,Available,Available,Available,8230000
+2015,1800,116928,10,Honda,Civic,Hybrid,Automatic,Used,Ratnapura,Available,Available,Not Available,Available,3381000
+2008,2000,132377,17,Honda,CR-V,Petrol,Automatic,Used,Badulla,Available,Available,Available,Available,3642000
+2010,1500,221687,15,Honda,Vezel,Petrol,Tiptronic,Used,Colombo,Available,Available,Available,Available,2138000
+2024,1500,1793,1,Honda,Grace,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Available,8660000
+2018,0,96144,7,Nissan,Leaf,Electric,Manual,Used,Kandy,Available,Available,Available,Available,3510000
+2021,2000,18931,4,Honda,CR-V,Hybrid,Manual,Used,Jaffna,Available,Available,Not Available,Available,9222000
+2015,660,117504,10,Suzuki,Spacia,Hybrid,Tiptronic,Used,Gampaha,Available,Available,Available,Available,2092000
+2011,660,133071,14,Suzuki,Hustler,Hybrid,Automatic,Used,Colombo,Available,Available,Not Available,Available,1767000
+2016,1000,67583,9,Toyota,Raize,Petrol,Automatic,Reconditioned,Galle,Available,Available,Available,Available,4086000
+2009,1500,264050,16,Mitsubishi,Lancer,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,1043000
+2018,1200,71567,7,Mitsubishi,Attrage,Petrol,Automatic,Used,Batticaloa,Available,Available,Available,Available,2128000
+2013,1800,182547,12,Honda,Civic,Hybrid,Tiptronic,Used,Colombo,Available,Available,Available,Not Available,3108000
+2020,1300,76317,5,Honda,Fit,Petrol,Automatic,Used,Kandy,Available,Available,Available,Available,3253000
+2009,2800,183389,16,Toyota,Land Cruiser Prado,Petrol,Automatic,Used,Gampaha,Available,Available,Available,Available,7778000
+2020,1500,29324,5,Honda,Grace,Petrol,Automatic,Reconditioned,Galle,Available,Available,Available,Available,5907000
+2008,2000,195016,17,Honda,CR-V,Hybrid,Automatic,Reconditioned,Galle,Available,Available,Available,Available,3717000
+2012,2800,178450,13,Toyota,Land Cruiser Prado,Petrol,Automatic,Used,Colombo,Available,Available,Available,Not Available,10495000
+2013,1500,68881,12,Toyota,Aqua,Hybrid,Automatic,Used,Gampaha,Available,Available,Available,Available,2871000
+2008,660,263132,17,Suzuki,Wagon R,Hybrid,Automatic,Used,Kandy,Available,Not Available,Not Available,Available,878000
+2012,2000,110308,13,Mitsubishi,Outlander,Hybrid,Automatic,Reconditioned,Colombo,Not Available,Available,Available,Available,5578000
+2018,660,96798,7,Suzuki,Every,Petrol,Manual,Reconditioned,Hambantota,Available,Available,Available,Available,1801000
+2019,1500,30305,6,Toyota,Aqua,Petrol,Automatic,Used,Matara,Available,Available,Not Available,Available,4046000
+2019,2000,63333,6,Hyundai,Tucson,Petrol,Automatic,Used,Colombo,Available,Available,Not Available,Not Available,6361000
+2023,1500,27674,2,MG,ZS,Petrol,Automatic,Used,Kandy,Available,Available,Available,Available,7174000
+2017,1500,30534,8,Nissan,Sunny,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,3190000
+2015,1000,65631,10,Micro,VXI,Petrol,Automatic,Used,Kalutara,Available,Available,Available,Available,1093000
+2010,1500,203266,15,Toyota,Aqua,Petrol,Manual,Reconditioned,Kurunegala,Available,Not Available,Available,Available,1133000
+2022,1500,35793,3,MG,ZS,Petrol,Automatic,Reconditioned,Kalutara,Available,Available,Available,Available,7568000
+2023,2000,46053,2,Honda,CR-V,Hybrid,Automatic,Used,Kalutara,Available,Available,Available,Available,11138000
+2011,1500,156976,14,Toyota,Premio,Hybrid,Automatic,Used,Kalutara,Available,Available,Available,Available,2643000
+2009,800,306492,16,Suzuki,Alto,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,800000
+2017,1200,87633,8,Nissan,Note,Petrol,Manual,Used,Colombo,Available,Available,Available,Not Available,2801000
+2015,2000,128912,10,BMW,320i,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,9136000
+2009,1500,113077,16,Toyota,Corolla,Petrol,Automatic,Used,Colombo,Available,Available,Not Available,Available,2398000
+2009,800,136355,16,Suzuki,Alto,Petrol,Automatic,Used,Kalutara,Available,Not Available,Available,Not Available,847000
+2023,1000,17322,2,Toyota,Vitz,Petrol,Automatic,Used,Kandy,Available,Available,Available,Available,3483000
+2015,1500,113897,10,Toyota,Corolla,Hybrid,Automatic,Used,Gampaha,Available,Available,Available,Available,4585000
+2018,1800,92992,7,Toyota,Prius,Hybrid,Tiptronic,Used,Kalutara,Available,Available,Available,Available,5365000
+2010,2000,162546,15,Hyundai,Tucson,Diesel,Manual,Reconditioned,Kurunegala,Available,Available,Available,Available,2724000
+2012,0,96831,13,Nissan,Leaf,Electric,Automatic,Used,Matara,Available,Available,Available,Not Available,2055000
+2009,1500,224820,16,Mitsubishi,Xpander,Petrol,Automatic,Used,Colombo,Available,Available,Not Available,Available,2670000
+2016,2000,75682,9,BMW,520d,Diesel,Automatic,Used,Colombo,Available,Available,Available,Available,13357000
+2012,2000,161432,13,Mitsubishi,Outlander,Petrol,Automatic,Used,Kandy,Available,Available,Available,Available,3169000
+2013,1500,109354,12,Honda,Vezel,Petrol,Automatic,Used,Kalutara,Available,Available,Available,Available,4583000
+2015,1500,144689,10,Honda,City,Petrol,Automatic,Used,Kurunegala,Available,Available,Not Available,Available,2204000
+2014,2100,130790,11,Mercedes-Benz,E300,Diesel,Automatic,Used,Badulla,Available,Available,Available,Available,10376000
+2021,1500,16116,4,Nissan,Sunny,Petrol,Automatic,Used,Gampaha,Available,Available,Available,Available,4189000
+2017,1800,45192,8,Honda,Civic,Hybrid,Automatic,Used,Badulla,Available,Available,Available,Available,4929000
+2015,1200,57900,10,Nissan,March,Petrol,Automatic,Used,Kalutara,Available,Available,Not Available,Available,1624000
+2016,1800,66815,9,Honda,Civic,Hybrid,Automatic,Used,Gampaha,Available,Available,Available,Not Available,5296000
+2018,660,148988,7,Suzuki,Hustler,Petrol,Manual,Used,Kandy,Available,Available,Available,Available,2152000
+2022,660,5890,3,Suzuki,Wagon R,Petrol,Manual,Used,Colombo,Available,Available,Available,Available,2943000
+2020,2800,61621,5,Toyota,Hilux,Diesel,Automatic,Used,Colombo,Available,Available,Available,Not Available,14598000
+2008,1000,205352,17,Toyota,Vitz,Petrol,Manual,Used,Negombo,Available,Not Available,Not Available,Available,814000
+2008,1800,101202,17,Toyota,CHR,Hybrid,Automatic,Used,Matara,Available,Available,Available,Not Available,3251000
+2011,1500,159976,14,Toyota,Corolla,Hybrid,Automatic,Used,Jaffna,Available,Available,Available,Available,1988000
+2021,1200,47107,4,Nissan,March,Petrol,Automatic,Used,Negombo,Available,Available,Available,Available,2673000
+2012,1000,169673,13,Toyota,Vitz,Petrol,Automatic,Used,Kurunegala,Available,Available,Available,Available,1293000
+2016,1000,49206,9,Toyota,Raize,Petrol,Automatic,Used,Colombo,Available,Available,Not Available,Available,4397000
+2024,1600,5609,1,Mercedes-Benz,A180,Petrol,Automatic,Used,Galle,Available,Available,Available,Available,12021000
+2018,2000,102986,7,BMW,320i,Petrol,Automatic,Used,Matara,Available,Available,Available,Available,8914000
+2017,660,45128,8,Suzuki,Wagon R,Petrol,Tiptronic,Used,Colombo,Available,Available,Available,Not Available,2582000
+2015,1300,59096,10,Honda,Fit,Hybrid,Automatic,Used,Matara,Available,Available,Not Available,Available,3230000
+2014,1800,79687,11,Toyota,Prius,Hybrid,Automatic,Reconditioned,Matara,Available,Available,Not Available,Available,3993000
+2011,1500,204909,14,Honda,Grace,Petrol,Automatic,Used,Kurunegala,Available,Available,Available,Available,1296000
+2014,1200,107118,11,Suzuki,Swift,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,2366000
+2017,1500,85181,8,Toyota,Premio,Hybrid,Automatic,Used,Galle,Available,Available,Available,Not Available,5382000
+2012,1000,155066,13,Micro,Trend,Petrol,Manual,Used,Colombo,Not Available,Available,Available,Available,800000
+2017,1500,72170,8,Toyota,Premio,Petrol,Automatic,Used,Kalutara,Not Available,Available,Not Available,Not Available,4780000
+2009,1200,184613,16,Nissan,Note,Petrol,Automatic,Used,Gampaha,Available,Available,Available,Available,1092000
+2011,800,111973,14,Suzuki,Alto,Petrol,Automatic,Used,Jaffna,Available,Available,Available,Available,915000
+2011,1500,128969,14,Toyota,Premio,Hybrid,Automatic,Used,Gampaha,Not Available,Not Available,Available,Not Available,3125000
+2016,1200,93229,9,Hyundai,i10,Petrol,Automatic,Used,Kurunegala,Available,Available,Available,Available,1271000
+2019,1500,36185,6,MG,ZS,Petrol,Automatic,Used,Kurunegala,Available,Available,Available,Not Available,5430000
+2010,1500,63277,15,Toyota,Aqua,Petrol,Automatic,Used,Hambantota,Available,Available,Not Available,Not Available,1493000
+2019,2000,104342,6,Hyundai,Tucson,Diesel,Automatic,Used,Kandy,Available,Available,Not Available,Available,6420000
+2013,1500,164924,12,Honda,Grace,Hybrid,Automatic,Used,Colombo,Available,Available,Not Available,Not Available,2976000
+2015,2000,125179,10,BMW,X1,Diesel,Manual,Used,Colombo,Available,Available,Not Available,Available,8676000
+2018,2000,79863,7,BMW,X1,Diesel,Manual,Used,Negombo,Available,Available,Available,Available,11176000
+2020,1000,58778,5,Toyota,Vitz,Petrol,Automatic,Used,Kurunegala,Available,Available,Not Available,Available,2943000
+2012,1800,150432,13,Toyota,CHR,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Not Available,4425000
+2017,2000,47828,8,Nissan,X-Trail,Hybrid,Automatic,Used,Galle,Available,Available,Not Available,Available,7769000
+2011,1000,119309,14,Toyota,Vitz,Petrol,Automatic,Used,Anuradhapura,Available,Available,Available,Available,1166000
+2018,3200,54807,7,Mitsubishi,Montero,Diesel,Automatic,Used,Colombo,Available,Not Available,Available,Available,16373000
+2023,1500,11124,2,Toyota,Aqua,Petrol,Automatic,Used,Kurunegala,Available,Available,Available,Available,4630000
+2017,660,75464,8,Suzuki,Spacia,Petrol,Automatic,Used,Negombo,Available,Available,Available,Available,2638000
+2017,1500,117594,8,Toyota,Corolla,Hybrid,Automatic,Used,Colombo,Not Available,Available,Not Available,Available,4204000
+2023,1200,8666,2,Hyundai,i10,Petrol,Automatic,Used,Colombo,Available,Available,Not Available,Available,3595000
+2023,1200,26670,2,Nissan,Note,Hybrid,Automatic,Reconditioned,Kurunegala,Available,Available,Not Available,Available,5069000
+2009,1500,153571,16,Mitsubishi,Lancer,Petrol,Automatic,Used,Kalutara,Available,Available,Available,Available,1145000
+2013,2000,117087,12,Honda,CR-V,Petrol,Manual,Used,Kalutara,Available,Available,Not Available,Available,4123000
+2018,1000,71118,7,Micro,VXI,Petrol,Manual,Used,Colombo,Not Available,Available,Available,Available,1311000
+2008,1500,160814,17,Toyota,Aqua,Hybrid,Automatic,Reconditioned,Gampaha,Available,Available,Not Available,Available,1832000
+2024,1600,936,1,Mercedes-Benz,A180,Petrol,Automatic,Brand New,Negombo,Available,Available,Not Available,Available,20629000
+2009,1200,192286,16,Nissan,Note,Hybrid,Automatic,Used,Ratnapura,Available,Available,Available,Available,1398000
+2024,1600,1173,1,Mercedes-Benz,A180,Petrol,Manual,Brand New,Kurunegala,Available,Available,Available,Available,16069000
+2022,0,24882,3,Hyundai,Kona,Electric,Automatic,Used,Jaffna,Available,Not Available,Not Available,Not Available,5933000
+2017,2000,148844,8,Honda,CR-V,Hybrid,Automatic,Used,Kalutara,Not Available,Available,Available,Available,7133000
+2023,1000,26807,2,Toyota,Raize,Petrol,Automatic,Used,Anuradhapura,Available,Available,Available,Available,6441000
+2011,1300,158767,14,Honda,Fit,Hybrid,Automatic,Reconditioned,Colombo,Not Available,Available,Available,Available,2272000
+2010,1500,170891,15,Toyota,Aqua,Petrol,Automatic,Used,Kandy,Available,Available,Not Available,Available,1400000
+2010,2000,256519,15,Honda,CR-V,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Available,3477000
+2015,1600,176056,10,Hyundai,Elantra,Petrol,Automatic,Used,Colombo,Available,Available,Available,Not Available,2574000
+2012,1000,153454,13,Toyota,Vitz,Petrol,Automatic,Used,Kalutara,Available,Available,Available,Available,1287000
+2018,660,135174,7,Suzuki,Wagon R,Petrol,Automatic,Used,Kandy,Available,Not Available,Available,Available,2288000
+2024,1000,19379,1,Toyota,Raize,Petrol,Automatic,Used,Jaffna,Available,Available,Available,Available,5754000
+2010,1500,192274,15,Mitsubishi,Xpander,Petrol,Automatic,Used,Colombo,Available,Not Available,Available,Not Available,2321000
+2011,1000,127242,14,Toyota,Vitz,Petrol,Automatic,Used,Negombo,Available,Available,Available,Not Available,1188000
+2024,660,2346,1,Suzuki,Hustler,Hybrid,Automatic,Used,Matara,Available,Available,Available,Available,4720000
+2021,660,53480,4,Suzuki,Hustler,Hybrid,Automatic,Reconditioned,Galle,Available,Available,Available,Available,4847000
+2016,660,101974,9,Suzuki,Hustler,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Available,3239000
+2014,1000,77438,11,Micro,Panda,Petrol,Automatic,Used,Gampaha,Available,Available,Not Available,Available,988000
+2020,1200,36566,5,Nissan,March,Petrol,Automatic,Used,Kandy,Available,Available,Not Available,Available,2399000
+2019,660,90987,6,Suzuki,Wagon R,Petrol,Automatic,Used,Kandy,Available,Available,Available,Not Available,2651000
+2018,1200,55511,7,Suzuki,Swift,Petrol,Manual,Reconditioned,Gampaha,Available,Available,Not Available,Available,2917000
+2012,1000,160802,13,Toyota,Raize,Petrol,Manual,Used,Colombo,Available,Available,Not Available,Available,2172000
+2014,1500,100394,11,Nissan,Sunny,Petrol,Automatic,Used,Kandy,Available,Available,Available,Available,1940000
+2020,3200,61294,5,Mitsubishi,Montero,Diesel,Automatic,Used,Nuwara Eliya,Available,Available,Not Available,Available,12996000
+2018,0,35351,7,MG,ZSEV,Electric,Automatic,Used,Batticaloa,Not Available,Available,Available,Not Available,4785000
+2020,1200,48263,5,Nissan,March,Petrol,Manual,Used,Matara,Available,Available,Available,Not Available,2006000
+2016,2000,131515,9,Nissan,X-Trail,Hybrid,Tiptronic,Reconditioned,Colombo,Available,Available,Available,Available,7018000
+2014,0,116748,11,Hyundai,Kona,Electric,Automatic,Used,Ratnapura,Available,Available,Available,Available,3163000
+2019,1500,85339,6,Toyota,Corolla,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,5587000
+2020,2100,67328,5,Mercedes-Benz,E300,Hybrid,Automatic,Used,Galle,Available,Available,Not Available,Available,23084000
+2023,1300,19232,2,Honda,Fit,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Available,5955000
+2017,1500,120212,8,Toyota,Corolla,Hybrid,Automatic,Reconditioned,Kalutara,Available,Available,Available,Available,5042000
+2023,660,29034,2,Suzuki,Wagon R,Petrol,Manual,Used,Kurunegala,Available,Not Available,Not Available,Not Available,2895000
+2013,1500,96583,12,Toyota,Aqua,Petrol,Manual,Used,Colombo,Available,Available,Available,Available,2111000
+2018,1800,74985,7,Toyota,CHR,Hybrid,Automatic,Used,Kalutara,Available,Available,Not Available,Not Available,7547000
+2023,1500,18894,2,Honda,Grace,Petrol,Automatic,Used,Negombo,Available,Available,Available,Not Available,5981000
+2014,2000,35457,11,Hyundai,Tucson,Diesel,Automatic,Used,Batticaloa,Available,Available,Available,Available,4182000
+2016,660,131036,9,Suzuki,Wagon R,Hybrid,Automatic,Used,Matara,Available,Available,Available,Available,1670000
+2024,1000,826,1,Toyota,Raize,Petrol,Automatic,Brand New,Colombo,Available,Available,Available,Available,11467000
+2023,660,23216,2,Suzuki,Every,Petrol,Manual,Reconditioned,Kurunegala,Available,Available,Available,Available,2729000
+2012,1500,103208,13,Toyota,Premio,Hybrid,Automatic,Used,Matara,Available,Available,Available,Available,2656000
+2016,2000,41638,9,BMW,320i,Petrol,Manual,Used,Gampaha,Available,Available,Not Available,Available,9242000
+2023,1800,565,2,Honda,Civic,Petrol,Tiptronic,Brand New,Matara,Available,Not Available,Not Available,Not Available,8942000
+2010,0,164163,15,Hyundai,Kona,Electric,Automatic,Used,Kandy,Available,Available,Available,Available,2168000
+2019,1500,52225,6,Honda,City,Petrol,Manual,Reconditioned,Kalutara,Available,Available,Available,Available,3498000
+2011,1800,93062,14,Toyota,Prius,Hybrid,Automatic,Reconditioned,Hambantota,Not Available,Available,Available,Not Available,3184000
+2023,1200,21103,2,Mitsubishi,Attrage,Petrol,Automatic,Used,Gampaha,Not Available,Not Available,Available,Available,4519000
+2016,1000,57776,9,Micro,Trend,Petrol,Automatic,Used,Kurunegala,Available,Not Available,Available,Available,1159000
+2010,660,197404,15,Suzuki,Spacia,Petrol,Manual,Used,Ratnapura,Available,Available,Available,Available,800000
+2008,1500,193145,17,Honda,Vezel,Petrol,Automatic,Used,Kandy,Available,Available,Available,Available,2350000
+2017,1800,48276,8,Honda,Civic,Petrol,Automatic,Reconditioned,Gampaha,Available,Available,Available,Available,6073000
+2016,1500,87077,9,Honda,City,Petrol,Automatic,Used,Colombo,Available,Available,Not Available,Not Available,3034000
+2018,2000,99108,7,BMW,X1,Diesel,Automatic,Used,Colombo,Available,Available,Available,Not Available,12689000
+2013,2800,126140,12,Toyota,Land Cruiser Prado,Diesel,Automatic,Used,Galle,Available,Available,Available,Available,13267000
+2021,1500,18673,4,Mitsubishi,Lancer,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,4381000
+2023,800,469,2,Suzuki,Alto,Petrol,Automatic,Brand New,Colombo,Available,Available,Not Available,Not Available,4858000
+2008,1200,255831,17,Mitsubishi,Attrage,Petrol,Automatic,Used,Kandy,Available,Available,Available,Available,800000
+2014,800,162590,11,Suzuki,Alto,Petrol,Manual,Used,Galle,Available,Available,Available,Available,856000
+2019,1000,99164,6,Micro,Panda,Petrol,Automatic,Reconditioned,Kalutara,Available,Available,Available,Available,1554000
+2014,1800,96573,11,Toyota,Prius,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Available,4259000
+2008,1500,229517,17,Mitsubishi,Xpander,Petrol,Automatic,Used,Colombo,Not Available,Available,Available,Available,2512000
+2015,660,88807,10,Suzuki,Every,Petrol,Manual,Reconditioned,Matara,Available,Available,Available,Available,1258000
+2021,1500,37946,4,Nissan,Sunny,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,3761000
+2022,1500,41306,3,Honda,Grace,Petrol,Automatic,Reconditioned,Jaffna,Available,Available,Available,Available,5642000
+2021,1300,27039,4,Honda,Fit,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Available,5315000
+2015,1500,75612,10,Honda,Grace,Hybrid,Automatic,Reconditioned,Kalutara,Available,Not Available,Not Available,Not Available,3663000
+2023,1200,20609,2,Nissan,Note,Hybrid,Automatic,Used,Negombo,Available,Available,Available,Not Available,6066000
+2019,800,55089,6,Suzuki,Alto,Petrol,Automatic,Reconditioned,Colombo,Available,Available,Not Available,Available,2918000
+2014,1500,122125,11,Mitsubishi,Xpander,Petrol,Automatic,Used,Colombo,Available,Available,Not Available,Available,4679000
+2014,1000,44069,11,Toyota,Raize,Petrol,Automatic,Used,Hambantota,Available,Available,Available,Available,2902000
+2015,1500,67349,10,Nissan,Sunny,Petrol,Automatic,Used,Kandy,Available,Not Available,Available,Available,2164000
+2008,1500,224653,17,Mitsubishi,Xpander,Petrol,Automatic,Used,Gampaha,Available,Available,Available,Available,2233000
+2009,1500,232549,16,Nissan,Sunny,Petrol,Manual,Used,Gampaha,Available,Available,Available,Available,800000
+2020,1500,23661,5,Toyota,Premio,Hybrid,Automatic,Used,Batticaloa,Available,Available,Available,Available,6514000
+2017,1500,55342,8,Mitsubishi,Xpander,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,6021000
+2020,1500,76782,5,Toyota,Axio,Hybrid,Automatic,Used,Gampaha,Available,Available,Not Available,Available,4658000
+2011,1500,175997,14,Toyota,Corolla,Petrol,Automatic,Used,Colombo,Available,Available,Available,Not Available,2206000
+2017,1200,109540,8,Nissan,March,Petrol,Automatic,Used,Gampaha,Available,Available,Available,Available,1983000
+2011,1200,137303,14,Suzuki,Swift,Petrol,Manual,Used,Colombo,Available,Not Available,Available,Available,1398000
+2011,1800,154601,14,Toyota,CHR,Petrol,Automatic,Used,Kandy,Available,Not Available,Not Available,Available,3058000
+2018,1200,88548,7,Nissan,Note,Petrol,Automatic,Used,Kalutara,Available,Available,Available,Available,3208000
+2015,1500,67991,10,Honda,City,Petrol,Manual,Used,Kalutara,Available,Available,Available,Available,2705000
+2008,1500,260367,17,Toyota,Corolla,Petrol,Automatic,Used,Batticaloa,Available,Available,Available,Available,1296000
+2024,1500,12715,1,Nissan,Sunny,Petrol,Automatic,Used,Gampaha,Available,Available,Available,Available,4023000
+2022,2000,22873,3,BMW,520d,Diesel,Manual,Used,Gampaha,Available,Available,Available,Available,16005000
+2015,0,90250,10,Nissan,Leaf,Electric,Automatic,Reconditioned,Gampaha,Available,Available,Available,Available,3873000
+2021,0,63046,4,Nissan,Leaf,Electric,Automatic,Used,Matara,Available,Available,Available,Available,4645000
+2023,0,20833,2,Nissan,Leaf,Electric,Automatic,Used,Colombo,Available,Available,Available,Available,7582000
+2019,660,83797,6,Suzuki,Hustler,Hybrid,Automatic,Used,Kalutara,Available,Available,Not Available,Available,3709000
+2010,1200,205206,15,Hyundai,i10,Petrol,Manual,Reconditioned,Negombo,Available,Available,Available,Not Available,800000
+2019,1800,42133,6,Toyota,CHR,Hybrid,Automatic,Used,Negombo,Available,Available,Available,Available,8532000
+2021,2800,75143,4,Toyota,Hilux,Diesel,Automatic,Used,Anuradhapura,Available,Available,Not Available,Not Available,10497000
+2018,1300,60359,7,Honda,Fit,Petrol,Manual,Used,Badulla,Available,Available,Available,Available,2771000
+2012,1200,104604,13,Suzuki,Swift,Petrol,Automatic,Used,Matara,Available,Available,Not Available,Available,1527000
+2018,1500,106127,7,Honda,Vezel,Petrol,Tiptronic,Used,Gampaha,Available,Available,Not Available,Not Available,6207000
+2023,1500,24987,2,Nissan,Sunny,Petrol,Automatic,Used,Matara,Available,Available,Available,Available,3822000
+2022,1500,27744,3,MG,HS,Petrol,Automatic,Used,Batticaloa,Not Available,Available,Available,Available,6342000
+2010,1500,167749,15,Toyota,Aqua,Hybrid,Automatic,Used,Gampaha,Available,Not Available,Available,Not Available,1537000
+2018,2000,84745,7,BMW,320i,Petrol,Manual,Used,Jaffna,Available,Available,Available,Available,6889000
+2019,1800,78932,6,Toyota,CHR,Hybrid,Automatic,Used,Jaffna,Available,Available,Available,Not Available,7016000
+2016,800,70173,9,Suzuki,Alto,Petrol,Automatic,Used,Badulla,Available,Available,Available,Available,1157000
+2015,2000,113054,10,BMW,320i,Petrol,Automatic,Reconditioned,Gampaha,Available,Available,Available,Available,9080000
+2016,1200,101136,9,Suzuki,Swift,Petrol,Automatic,Used,Hambantota,Available,Available,Available,Not Available,2089000
+2021,1200,61052,4,Suzuki,Swift,Petrol,Automatic,Used,Kalutara,Available,Available,Available,Not Available,3479000
+2021,1500,19144,4,Toyota,Corolla,Petrol,Manual,Used,Colombo,Available,Not Available,Not Available,Available,6086000
+2013,2800,190366,12,Toyota,Land Cruiser Prado,Petrol,Automatic,Reconditioned,Colombo,Available,Available,Not Available,Available,13513000
+2024,2000,1500,1,BMW,520d,Diesel,Automatic,Reconditioned,Anuradhapura,Available,Not Available,Available,Available,22527000
+2017,3200,81270,8,Mitsubishi,Montero,Diesel,Automatic,Used,Gampaha,Available,Available,Not Available,Not Available,11928000
+2017,1500,101908,8,Toyota,Premio,Hybrid,Manual,Reconditioned,Gampaha,Available,Available,Not Available,Available,5292000
+2016,1800,169512,9,Toyota,CHR,Hybrid,Automatic,Used,Kandy,Available,Not Available,Not Available,Not Available,4985000
+2019,1800,68037,6,Toyota,CHR,Hybrid,Automatic,Reconditioned,Anuradhapura,Available,Available,Available,Available,8469000
+2021,1500,55079,4,Nissan,Sunny,Petrol,Automatic,Used,Gampaha,Available,Available,Available,Available,3309000
+2023,660,16039,2,Suzuki,Wagon R,Petrol,Automatic,Used,Negombo,Available,Available,Available,Not Available,3703000
+2023,1200,28788,2,Suzuki,Swift,Petrol,Manual,Reconditioned,Gampaha,Available,Available,Available,Available,4583000
+2020,2800,64172,5,Toyota,Hilux,Diesel,Manual,Used,Colombo,Available,Available,Not Available,Available,13840000
+2008,660,274058,17,Suzuki,Every,Petrol,Automatic,Used,Kurunegala,Not Available,Available,Available,Available,800000
+2010,1000,205455,15,Micro,VXI,Petrol,Manual,Used,Colombo,Available,Available,Not Available,Available,800000
+2012,1200,119593,13,Suzuki,Swift,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,1748000
+2021,1300,61898,4,Honda,Fit,Petrol,Automatic,Reconditioned,Jaffna,Available,Available,Available,Available,3899000
+2021,660,70181,4,Suzuki,Spacia,Petrol,Automatic,Used,Galle,Available,Not Available,Available,Available,3454000
+2014,1800,161652,11,Toyota,CHR,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,4639000
+2019,800,70851,6,Suzuki,Alto,Petrol,Automatic,Reconditioned,Colombo,Available,Available,Available,Available,2805000
+2009,2800,100511,16,Toyota,Land Cruiser Prado,Petrol,Manual,Used,Kurunegala,Available,Available,Available,Not Available,6662000
+2020,1500,61891,5,Honda,Vezel,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Available,8265000
+2022,2000,22154,3,Honda,CR-V,Hybrid,Automatic,Used,Ratnapura,Available,Available,Available,Available,11412000
+2018,1500,90875,7,Toyota,Axio,Petrol,Automatic,Used,Kandy,Available,Available,Available,Available,3849000
+2014,1800,65462,11,Toyota,CHR,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,6007000
+2021,2000,62289,4,Mercedes-Benz,C200,Petrol,Automatic,Used,Kurunegala,Available,Available,Available,Available,12761000
+2014,1800,99384,11,Toyota,Prius,Hybrid,Tiptronic,Reconditioned,Batticaloa,Not Available,Available,Available,Not Available,3786000
+2011,1200,147059,14,Suzuki,Swift,Petrol,Manual,Used,Colombo,Available,Available,Not Available,Available,1242000
+2016,2800,79682,9,Toyota,Hilux,Diesel,Manual,Used,Batticaloa,Available,Available,Available,Available,6962000
+2020,1500,62910,5,MG,HS,Petrol,Manual,Reconditioned,Matara,Available,Available,Not Available,Available,6699000
+2011,1800,176840,14,Honda,Civic,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,2603000
+2019,2000,54890,6,Nissan,X-Trail,Hybrid,Automatic,Used,Colombo,Available,Available,Not Available,Available,8874000
+2016,2000,96558,9,Honda,CR-V,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,7438000
+2015,2800,90688,10,Toyota,Hilux,Diesel,Automatic,Reconditioned,Ratnapura,Available,Available,Available,Available,8447000
+2014,2800,95465,11,Toyota,Hilux,Diesel,Manual,Used,Colombo,Available,Not Available,Not Available,Available,7969000
+2018,1500,105297,7,Honda,Vezel,Petrol,Manual,Used,Kalutara,Available,Available,Not Available,Available,4932000
+2020,2000,44179,5,Nissan,X-Trail,Petrol,Automatic,Used,Negombo,Available,Available,Available,Not Available,7811000
+2012,2800,44187,13,Toyota,Hilux,Diesel,Automatic,Used,Colombo,Available,Available,Available,Not Available,8116000
+2011,1000,247740,14,Micro,Trend,Petrol,Automatic,Used,Kandy,Available,Available,Available,Not Available,800000
+2021,1800,42979,4,Toyota,CHR,Hybrid,Automatic,Used,Jaffna,Available,Available,Available,Available,7210000
+2024,1800,9088,1,Toyota,Prius,Hybrid,Automatic,Used,Colombo,Available,Not Available,Available,Available,10701000
+2016,2000,100143,9,BMW,320i,Petrol,Tiptronic,Used,Batticaloa,Available,Available,Available,Not Available,7452000
+2016,1200,98817,9,Suzuki,Swift,Petrol,Automatic,Used,Ratnapura,Available,Available,Available,Available,2154000
+2010,1000,132500,15,Micro,VXI,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,800000
+2023,1600,24539,2,Hyundai,Elantra,Petrol,Tiptronic,Used,Kalutara,Available,Available,Not Available,Available,4791000
+2023,2000,18024,2,Mercedes-Benz,C200,Petrol,Manual,Used,Kalutara,Available,Available,Available,Available,15008000
+2017,1200,91688,8,Nissan,March,Petrol,Automatic,Used,Gampaha,Available,Available,Available,Available,2204000
+2019,2000,32095,6,BMW,320i,Petrol,Manual,Used,Hambantota,Available,Available,Not Available,Available,10345000
+2022,1200,10691,3,Hyundai,i10,Petrol,Automatic,Used,Anuradhapura,Available,Available,Available,Available,2566000
+2013,660,114494,12,Suzuki,Hustler,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Not Available,2287000
+2017,0,95412,8,Hyundai,Kona,Electric,Automatic,Used,Negombo,Available,Available,Available,Available,5301000
+2020,660,59745,5,Suzuki,Every,Petrol,Manual,Used,Colombo,Available,Available,Available,Not Available,2727000
+2020,0,54083,5,MG,ZSEV,Electric,Automatic,Used,Colombo,Available,Available,Available,Available,7891000
+2010,1500,206121,15,Toyota,Premio,Petrol,Automatic,Reconditioned,Colombo,Available,Available,Not Available,Available,2253000
+2024,660,12569,1,Suzuki,Every,Petrol,Tiptronic,Used,Colombo,Available,Available,Not Available,Not Available,3727000
+2011,2000,219679,14,Honda,CR-V,Hybrid,Automatic,Used,Negombo,Available,Available,Available,Available,3826000
+2008,2000,59914,17,Mitsubishi,Outlander,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Available,4443000
+2015,1500,132209,10,Honda,Vezel,Petrol,Automatic,Used,Jaffna,Available,Available,Available,Available,4076000
+2023,1500,1352,2,Honda,Grace,Hybrid,Manual,Brand New,Colombo,Available,Available,Not Available,Available,9546000
+2014,1800,128815,11,Toyota,Prius,Hybrid,Automatic,Used,Matara,Available,Available,Available,Available,3614000
+2017,1000,122668,8,Micro,Panda,Petrol,Manual,Reconditioned,Colombo,Available,Available,Available,Available,1171000
+2023,2100,22040,2,Mercedes-Benz,E300,Diesel,Manual,Used,Kandy,Available,Available,Available,Available,19549000
+2016,1500,81811,9,MG,ZS,Petrol,Automatic,Reconditioned,Colombo,Available,Available,Not Available,Available,4863000
+2019,2000,66272,6,Hyundai,Tucson,Petrol,Automatic,Used,Nuwara Eliya,Available,Available,Available,Available,6164000
+2018,1500,90053,7,Honda,Vezel,Petrol,Manual,Used,Gampaha,Available,Available,Available,Available,5840000
+2011,660,99996,14,Suzuki,Spacia,Hybrid,Automatic,Used,Kalutara,Available,Not Available,Available,Available,1454000
+2023,1200,18692,2,Suzuki,Swift,Petrol,Manual,Reconditioned,Negombo,Available,Available,Available,Available,4115000
+2019,1500,54527,6,Mitsubishi,Lancer,Petrol,Manual,Used,Negombo,Available,Available,Not Available,Available,2983000
+2012,660,119683,13,Suzuki,Spacia,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,1618000
+2013,1000,165494,12,Toyota,Vitz,Petrol,Automatic,Reconditioned,Kandy,Available,Available,Available,Available,1472000
+2010,1300,199402,15,Honda,Fit,Petrol,Automatic,Used,Gampaha,Available,Available,Not Available,Not Available,1179000
+2010,1200,118108,15,Nissan,Note,Petrol,Manual,Used,Galle,Available,Available,Available,Available,1100000
+2023,0,7059,2,Hyundai,Kona,Electric,Automatic,Used,Anuradhapura,Not Available,Available,Available,Available,7168000
+2009,660,142530,16,Suzuki,Every,Petrol,Automatic,Used,Colombo,Available,Not Available,Not Available,Available,948000
+2024,800,381,1,Suzuki,Alto,Petrol,Manual,Brand New,Anuradhapura,Available,Available,Available,Available,2772000
+2016,1500,79327,9,Honda,City,Petrol,Automatic,Used,Kandy,Not Available,Available,Available,Available,3264000
+2008,2000,220324,17,Hyundai,Tucson,Petrol,Manual,Used,Gampaha,Available,Available,Available,Available,2300000
+2011,1000,138740,14,Toyota,Raize,Petrol,Automatic,Used,Galle,Available,Available,Not Available,Available,2289000
+2021,1800,42677,4,Toyota,CHR,Hybrid,Automatic,Used,Hambantota,Available,Available,Available,Not Available,8098000
+2013,1200,112234,12,Suzuki,Swift,Petrol,Manual,Used,Kandy,Available,Not Available,Available,Available,1409000
+2009,1800,220454,16,Toyota,Prius,Hybrid,Automatic,Reconditioned,Ratnapura,Available,Available,Available,Not Available,1857000
+2013,1000,202440,12,Micro,Trend,Petrol,Automatic,Reconditioned,Anuradhapura,Available,Available,Available,Available,800000
+2018,1500,36726,7,Honda,Vezel,Petrol,Manual,Used,Colombo,Available,Not Available,Not Available,Available,6274000
+2024,1500,1045,1,Toyota,Corolla,Hybrid,Automatic,Brand New,Gampaha,Available,Available,Available,Available,11730000
+2011,660,165234,14,Suzuki,Wagon R,Hybrid,Manual,Reconditioned,Kandy,Available,Available,Available,Available,1098000
+2018,1500,94207,7,Mitsubishi,Xpander,Petrol,Automatic,Used,Gampaha,Available,Available,Available,Available,5617000
+2015,2000,96261,10,Hyundai,Tucson,Petrol,Automatic,Used,Nuwara Eliya,Available,Not Available,Available,Available,3867000
+2023,1800,19370,2,Toyota,Prius,Hybrid,Automatic,Used,Kalutara,Available,Available,Available,Available,7164000
+2020,1800,65194,5,Toyota,Prius,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Available,7184000
+2018,1500,65680,7,Toyota,Aqua,Petrol,Automatic,Used,Kalutara,Available,Not Available,Available,Available,3466000
+2022,2000,4141,3,BMW,520d,Diesel,Manual,Used,Kandy,Available,Available,Available,Available,16340000
+2011,1200,204327,14,Hyundai,i10,Petrol,Manual,Used,Batticaloa,Available,Available,Available,Not Available,800000
+2010,1300,188208,15,Honda,Fit,Petrol,Automatic,Used,Jaffna,Available,Not Available,Available,Available,994000
+2020,1500,34620,5,Toyota,Premio,Hybrid,Tiptronic,Used,Hambantota,Available,Available,Available,Not Available,6477000
+2021,2000,53440,4,Nissan,X-Trail,Petrol,Manual,Used,Negombo,Available,Available,Available,Not Available,7142000
+2008,660,256619,17,Suzuki,Spacia,Hybrid,Automatic,Used,Anuradhapura,Available,Available,Available,Not Available,952000
+2021,1200,49739,4,Nissan,March,Petrol,Automatic,Used,Ratnapura,Available,Available,Not Available,Available,2458000
+2008,1800,126564,17,Toyota,CHR,Petrol,Automatic,Used,Gampaha,Available,Available,Not Available,Available,3675000
+2020,1200,57219,5,Suzuki,Swift,Petrol,Automatic,Used,Kurunegala,Available,Available,Available,Not Available,2943000
+2021,1200,69418,4,Hyundai,i10,Petrol,Automatic,Used,Kurunegala,Available,Not Available,Available,Available,1937000
+2018,1300,82044,7,Honda,Fit,Hybrid,Automatic,Used,Kalutara,Available,Available,Available,Available,3449000
+2022,2000,22776,3,Mitsubishi,Outlander,Petrol,Manual,Used,Colombo,Available,Available,Available,Available,9910000
+2018,800,89069,7,Suzuki,Alto,Petrol,Automatic,Used,Galle,Available,Available,Available,Not Available,1705000
+2017,2000,56629,8,BMW,X1,Petrol,Manual,Used,Colombo,Available,Not Available,Not Available,Available,12845000
+2016,1500,124907,9,MG,HS,Petrol,Manual,Used,Kandy,Available,Available,Available,Available,3843000
+2012,1500,139293,13,Toyota,Premio,Hybrid,Automatic,Used,Gampaha,Available,Available,Available,Available,3321000
+2023,1800,17206,2,Toyota,CHR,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Available,11146000
+2008,660,247955,17,Suzuki,Every,Petrol,Manual,Used,Matara,Available,Available,Available,Available,800000
+2018,1800,97302,7,Honda,Civic,Hybrid,Automatic,Used,Kandy,Available,Available,Available,Available,5600000
+2023,1000,1956,2,Toyota,Raize,Petrol,Automatic,Brand New,Kurunegala,Available,Available,Not Available,Available,9029000
+2009,1500,111953,16,Honda,Vezel,Hybrid,Automatic,Used,Kandy,Available,Available,Available,Available,2748000
+2023,1800,24795,2,Toyota,CHR,Petrol,Automatic,Used,Batticaloa,Available,Available,Available,Available,8529000
+2014,1000,43441,11,Toyota,Raize,Petrol,Automatic,Used,Kandy,Not Available,Available,Not Available,Available,3980000
+2020,1200,37895,5,Nissan,Note,Petrol,Automatic,Used,Negombo,Available,Available,Not Available,Available,4195000
+2012,660,122574,13,Suzuki,Wagon R,Hybrid,Automatic,Used,Gampaha,Available,Available,Available,Not Available,1581000
+2016,1500,52854,9,Toyota,Axio,Petrol,Automatic,Reconditioned,Badulla,Available,Available,Available,Available,3705000
+2014,1200,88160,11,Suzuki,Swift,Petrol,Manual,Used,Gampaha,Available,Available,Not Available,Available,2074000
+2008,1500,51041,17,Toyota,Aqua,Hybrid,Manual,Reconditioned,Colombo,Available,Available,Available,Available,2084000
+2023,1500,24000,2,Mitsubishi,Lancer,Petrol,Manual,Used,Colombo,Not Available,Available,Not Available,Not Available,4809000
+2021,0,33878,4,Hyundai,Kona,Electric,Automatic,Used,Nuwara Eliya,Available,Available,Not Available,Not Available,7144000
+2024,1200,5693,1,Hyundai,i10,Petrol,Manual,Used,Kurunegala,Available,Available,Available,Not Available,2328000
+2018,1200,84050,7,Mitsubishi,Attrage,Petrol,Automatic,Reconditioned,Colombo,Available,Available,Available,Available,3616000
+2008,800,264861,17,Suzuki,Alto,Petrol,Automatic,Reconditioned,Kalutara,Available,Available,Available,Available,800000
+2009,1000,113950,16,Toyota,Raize,Petrol,Automatic,Reconditioned,Gampaha,Available,Not Available,Available,Available,2629000
+2024,0,11051,1,MG,ZSEV,Electric,Automatic,Used,Matara,Available,Available,Not Available,Available,7911000
+2014,2000,98028,11,Hyundai,Tucson,Petrol,Automatic,Used,Galle,Available,Available,Available,Not Available,4003000
+2010,1000,185343,15,Micro,Trend,Petrol,Automatic,Used,Kurunegala,Available,Available,Not Available,Available,800000
+2017,1200,85654,8,Mitsubishi,Attrage,Petrol,Automatic,Used,Colombo,Available,Available,Not Available,Not Available,2878000
+2012,1500,64517,13,Toyota,Axio,Hybrid,Automatic,Used,Kurunegala,Available,Available,Not Available,Available,2247000
+2018,1000,40664,7,Micro,Panda,Petrol,Automatic,Used,Colombo,Available,Available,Not Available,Available,1463000
+2009,0,211110,16,Nissan,Leaf,Electric,Automatic,Used,Gampaha,Available,Available,Not Available,Available,1478000
+2017,1500,84417,8,MG,HS,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,6672000
+2008,1300,172305,17,Honda,Fit,Petrol,Automatic,Used,Kurunegala,Not Available,Available,Available,Available,1026000
+2023,2800,18100,2,Toyota,Hilux,Diesel,Manual,Used,Galle,Available,Available,Available,Available,13249000
+2017,2800,54645,8,Toyota,Hilux,Diesel,Tiptronic,Used,Colombo,Available,Available,Available,Not Available,11996000
+2022,0,45902,3,Hyundai,Kona,Electric,Automatic,Used,Colombo,Available,Available,Available,Available,7618000
+2020,660,67412,5,Suzuki,Hustler,Petrol,Automatic,Reconditioned,Colombo,Available,Available,Available,Available,4409000
+2019,1800,33627,6,Toyota,CHR,Hybrid,Automatic,Reconditioned,Galle,Available,Available,Available,Available,8752000
+2023,1000,19870,2,Toyota,Raize,Petrol,Automatic,Used,Kurunegala,Available,Available,Available,Available,6382000
+2024,1500,5556,1,Honda,City,Petrol,Manual,Used,Kurunegala,Available,Not Available,Available,Not Available,4560000
+2022,1800,48682,3,Honda,Civic,Petrol,Manual,Used,Matara,Available,Available,Not Available,Not Available,5401000
+2018,2000,61679,7,Nissan,X-Trail,Hybrid,Automatic,Used,Jaffna,Available,Available,Available,Available,6155000
+2010,1000,116000,15,Micro,Trend,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,873000
+2022,1000,27173,3,Toyota,Vitz,Petrol,Automatic,Used,Kandy,Available,Available,Not Available,Not Available,3539000
+2009,1500,160944,16,Nissan,Sunny,Petrol,Manual,Used,Colombo,Available,Available,Not Available,Available,1152000
+2022,1800,31146,3,Toyota,Prius,Hybrid,Automatic,Used,Anuradhapura,Not Available,Available,Not Available,Available,6675000
+2021,1500,43873,4,Toyota,Aqua,Hybrid,Automatic,Used,Kalutara,Available,Available,Available,Available,4723000
+2012,1500,100197,13,Mitsubishi,Lancer,Petrol,Manual,Reconditioned,Gampaha,Available,Available,Available,Available,1885000
+2017,1000,135613,8,Micro,Trend,Petrol,Automatic,Used,Colombo,Available,Not Available,Available,Available,1527000
+2008,1000,209148,17,Toyota,Vitz,Petrol,Manual,Used,Colombo,Available,Available,Available,Not Available,892000
+2024,2000,1500,1,Hyundai,Tucson,Diesel,Automatic,Used,Gampaha,Available,Not Available,Available,Available,9718000
+2020,3200,51661,5,Mitsubishi,Montero,Diesel,Automatic,Used,Gampaha,Not Available,Available,Not Available,Available,16368000
+2019,2800,81342,6,Toyota,Hilux,Diesel,Automatic,Used,Colombo,Available,Available,Available,Available,13025000
+2015,1800,113825,10,Toyota,Prius,Hybrid,Automatic,Used,Kurunegala,Available,Available,Available,Available,4332000
+2021,1300,58269,4,Honda,Fit,Hybrid,Automatic,Reconditioned,Colombo,Available,Available,Available,Available,6228000
+2018,2000,91251,7,BMW,520d,Diesel,Tiptronic,Reconditioned,Colombo,Available,Available,Available,Available,17190000
+2023,2000,16108,2,BMW,520d,Diesel,Automatic,Used,Gampaha,Available,Available,Available,Not Available,18659000
+2016,1300,108805,9,Honda,Fit,Petrol,Automatic,Reconditioned,Kalutara,Available,Available,Available,Available,2779000
+2021,1500,52562,4,Mitsubishi,Xpander,Petrol,Automatic,Used,Colombo,Available,Available,Not Available,Available,8231000
+2008,1500,154958,17,Toyota,Corolla,Hybrid,Automatic,Used,Nuwara Eliya,Available,Available,Available,Available,2090000
+2022,660,16201,3,Suzuki,Every,Petrol,Automatic,Used,Kandy,Available,Available,Available,Not Available,2925000
+2015,1600,144100,10,Mercedes-Benz,A180,Petrol,Automatic,Used,Kurunegala,Available,Available,Available,Available,6019000
+2022,1800,49044,3,Toyota,CHR,Petrol,Manual,Used,Batticaloa,Available,Available,Available,Available,7184000
+2019,1200,31542,6,Suzuki,Swift,Petrol,Automatic,Used,Colombo,Available,Available,Not Available,Not Available,4620000
+2010,1500,173240,15,Toyota,Corolla,Petrol,Automatic,Reconditioned,Negombo,Available,Available,Available,Not Available,2368000
+2020,1500,60797,5,Honda,City,Petrol,Automatic,Used,Colombo,Available,Available,Not Available,Available,4911000
+2012,1800,122001,13,Toyota,CHR,Hybrid,Automatic,Used,Kurunegala,Available,Not Available,Available,Available,3503000
+2020,1500,55735,5,Mitsubishi,Xpander,Petrol,Manual,Used,Gampaha,Available,Available,Available,Not Available,6215000
+2019,2000,99439,6,BMW,520d,Diesel,Automatic,Used,Colombo,Available,Available,Available,Available,14865000
+2014,0,127890,11,MG,ZSEV,Electric,Automatic,Used,Badulla,Available,Available,Available,Not Available,3049000
+2009,2800,153933,16,Toyota,Land Cruiser Prado,Petrol,Automatic,Used,Gampaha,Available,Available,Available,Not Available,9518000
+2017,1000,89106,8,Micro,VXI,Petrol,Automatic,Used,Matara,Not Available,Available,Available,Available,1097000
+2019,3200,74952,6,Mitsubishi,Montero,Diesel,Manual,Used,Colombo,Available,Available,Not Available,Available,12228000
+2019,1600,66737,6,Hyundai,Elantra,Petrol,Automatic,Used,Gampaha,Available,Not Available,Available,Available,4172000
+2008,660,237621,17,Suzuki,Every,Petrol,Automatic,Reconditioned,Gampaha,Available,Available,Available,Available,870000
+2019,1000,63767,6,Micro,Trend,Petrol,Manual,Used,Badulla,Available,Available,Not Available,Available,1105000
+2020,1200,56703,5,Nissan,March,Petrol,Manual,Reconditioned,Kandy,Available,Available,Not Available,Available,2404000
+2024,660,17479,1,Suzuki,Every,Petrol,Automatic,Used,Kandy,Available,Available,Available,Available,3483000
+2018,1500,43242,7,Toyota,Axio,Petrol,Automatic,Reconditioned,Galle,Available,Available,Available,Not Available,4524000
+2015,1500,91773,10,MG,HS,Petrol,Automatic,Used,Ratnapura,Available,Available,Available,Available,4120000
+2009,1500,249979,16,Mitsubishi,Lancer,Petrol,Automatic,Used,Jaffna,Available,Available,Not Available,Not Available,986000
+2016,1800,121387,9,Toyota,CHR,Petrol,Manual,Used,Gampaha,Available,Available,Available,Available,4834000
+2014,660,121444,11,Suzuki,Wagon R,Petrol,Automatic,Used,Jaffna,Available,Available,Available,Available,1503000
+2023,2000,10178,2,Mercedes-Benz,C200,Petrol,Automatic,Reconditioned,Hambantota,Available,Not Available,Available,Available,19677000
+2014,2000,169911,11,BMW,520d,Diesel,Automatic,Used,Kalutara,Not Available,Available,Not Available,Available,8198000
+2016,1500,85944,9,Toyota,Premio,Petrol,Manual,Used,Colombo,Available,Available,Available,Available,4692000
+2009,1500,166244,16,Nissan,Sunny,Petrol,Automatic,Used,Gampaha,Available,Available,Available,Available,1154000
+2010,2000,124201,15,Honda,CR-V,Hybrid,Automatic,Used,Kandy,Available,Not Available,Available,Available,4020000
+2011,1800,91532,14,Toyota,CHR,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,4435000
+2011,1200,128509,14,Suzuki,Swift,Petrol,Manual,Used,Colombo,Available,Available,Available,Available,1306000
+2024,1500,3073,1,Toyota,Aqua,Hybrid,Automatic,Used,Gampaha,Available,Available,Available,Available,7212000
+2017,1500,77499,8,Toyota,Axio,Petrol,Automatic,Used,Anuradhapura,Available,Not Available,Available,Available,3188000
+2014,2000,149307,11,Mitsubishi,Outlander,Petrol,Automatic,Used,Kandy,Not Available,Available,Available,Available,4578000
+2015,1800,117856,10,Toyota,CHR,Petrol,Automatic,Used,Kurunegala,Available,Available,Not Available,Available,4344000
+2012,1200,126874,13,Nissan,March,Petrol,Tiptronic,Reconditioned,Colombo,Available,Available,Available,Available,1382000
+2017,1500,88608,8,Honda,City,Petrol,Manual,Used,Colombo,Available,Available,Not Available,Available,3267000
+2015,1500,97385,10,Toyota,Premio,Petrol,Automatic,Reconditioned,Colombo,Available,Available,Available,Available,5325000
+2013,660,123210,12,Suzuki,Every,Petrol,Automatic,Used,Gampaha,Available,Available,Available,Available,1484000
+2019,1200,51728,6,Nissan,Note,Petrol,Automatic,Used,Hambantota,Not Available,Available,Available,Available,3661000
+2012,1500,143115,13,Honda,City,Petrol,Automatic,Used,Gampaha,Available,Available,Available,Available,1779000
+2019,1000,37817,6,Micro,Panda,Petrol,Automatic,Used,Anuradhapura,Not Available,Available,Not Available,Available,1309000
+2023,1200,25838,2,Nissan,March,Petrol,Manual,Used,Gampaha,Available,Available,Not Available,Not Available,2980000
+2014,1500,156129,11,Toyota,Axio,Petrol,Manual,Used,Gampaha,Not Available,Available,Available,Available,1860000
+2012,1200,162272,13,Suzuki,Swift,Petrol,Automatic,Used,Kandy,Available,Available,Not Available,Available,1225000
+2019,1500,63045,6,Honda,Grace,Hybrid,Tiptronic,Used,Gampaha,Available,Available,Available,Available,5545000
+2021,1500,49448,4,MG,ZS,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,6968000
+2021,660,28166,4,Suzuki,Wagon R,Hybrid,Automatic,Reconditioned,Galle,Available,Available,Not Available,Available,3840000
+2011,1800,219442,14,Honda,Civic,Petrol,Automatic,Used,Negombo,Available,Available,Available,Available,1808000
+2021,660,52130,4,Suzuki,Spacia,Hybrid,Automatic,Used,Gampaha,Available,Available,Not Available,Available,4073000
+2013,1200,97703,12,Suzuki,Swift,Petrol,Automatic,Reconditioned,Colombo,Available,Available,Available,Not Available,2708000
+2019,1500,57009,6,Honda,City,Petrol,Automatic,Reconditioned,Colombo,Available,Available,Available,Available,5095000
+2016,1600,75049,9,Hyundai,Elantra,Petrol,Manual,Reconditioned,Gampaha,Available,Available,Available,Not Available,2815000
+2015,1200,185868,10,Suzuki,Swift,Petrol,Automatic,Reconditioned,Colombo,Available,Not Available,Not Available,Available,2094000
+2010,1500,238833,15,Honda,Vezel,Petrol,Automatic,Used,Kandy,Available,Available,Not Available,Available,2273000
+2018,1500,49522,7,Toyota,Aqua,Hybrid,Automatic,Used,Colombo,Not Available,Available,Available,Not Available,4451000
+2018,2000,81834,7,Mitsubishi,Outlander,Hybrid,Automatic,Used,Nuwara Eliya,Available,Available,Not Available,Available,8287000
+2017,2000,82085,8,Mitsubishi,Outlander,Petrol,Manual,Used,Anuradhapura,Available,Available,Available,Available,3981000
+2021,660,49331,4,Suzuki,Spacia,Hybrid,Automatic,Used,Kalutara,Available,Available,Available,Available,3323000
+2009,660,221784,16,Suzuki,Wagon R,Petrol,Manual,Used,Gampaha,Available,Not Available,Available,Available,835000
+2023,1300,21305,2,Honda,Fit,Hybrid,Automatic,Used,Gampaha,Available,Available,Available,Available,4808000
+2022,1000,34389,3,Toyota,Vitz,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,3508000
+2010,1800,150780,15,Toyota,CHR,Hybrid,Automatic,Used,Batticaloa,Available,Available,Available,Available,2532000
+2008,2800,74848,17,Toyota,Hilux,Diesel,Automatic,Used,Colombo,Available,Not Available,Available,Available,6802000
+2008,1800,185189,17,Toyota,CHR,Hybrid,Automatic,Used,Negombo,Available,Available,Not Available,Available,2974000
+2023,1000,17340,2,Toyota,Vitz,Petrol,Automatic,Used,Kurunegala,Available,Available,Available,Not Available,3206000
+2022,1500,48849,3,MG,HS,Petrol,Automatic,Reconditioned,Colombo,Available,Available,Available,Available,10961000
+2021,1800,59354,4,Toyota,Prius,Hybrid,Automatic,Used,Gampaha,Available,Available,Available,Not Available,7119000
+2016,2000,126030,9,Honda,CR-V,Petrol,Automatic,Used,Negombo,Not Available,Available,Available,Available,6278000
+2013,660,127823,12,Suzuki,Hustler,Petrol,Automatic,Used,Kalutara,Available,Available,Not Available,Not Available,2028000
+2016,2800,75278,9,Toyota,Land Cruiser Prado,Diesel,Manual,Used,Ratnapura,Available,Available,Available,Not Available,13480000
+2010,2800,208792,15,Toyota,Hilux,Diesel,Manual,Used,Kandy,Available,Available,Available,Available,3447000
+2017,1500,82274,8,Toyota,Corolla,Petrol,Automatic,Used,Anuradhapura,Available,Available,Available,Available,3111000
+2023,660,27877,2,Suzuki,Wagon R,Hybrid,Automatic,Used,Ratnapura,Available,Available,Available,Available,3688000
+2015,1800,167304,10,Toyota,CHR,Hybrid,Automatic,Used,Gampaha,Available,Available,Not Available,Available,5127000
+2015,1500,72250,10,Toyota,Aqua,Petrol,Manual,Used,Galle,Available,Available,Available,Available,2383000
+2017,1500,95590,8,Honda,Vezel,Petrol,Automatic,Used,Jaffna,Available,Available,Available,Not Available,5302000
+2013,1500,162433,12,Mitsubishi,Xpander,Petrol,Automatic,Used,Kandy,Available,Available,Available,Available,3207000
+2017,1000,103177,8,Micro,Panda,Petrol,Automatic,Used,Colombo,Available,Available,Available,Not Available,1084000
+2024,1500,9955,1,Mitsubishi,Xpander,Petrol,Automatic,Used,Colombo,Not Available,Available,Available,Available,11612000
+2019,1000,70836,6,Micro,VXI,Petrol,Manual,Used,Colombo,Available,Available,Not Available,Available,1370000
+2017,1500,46963,8,Toyota,Corolla,Petrol,Manual,Used,Gampaha,Available,Available,Available,Available,3756000
+2014,1500,155403,11,Toyota,Premio,Hybrid,Manual,Reconditioned,Kalutara,Available,Available,Available,Available,3629000
+2013,1000,155259,12,Toyota,Raize,Petrol,Automatic,Used,Hambantota,Available,Available,Available,Available,2553000
+2024,2000,7949,1,BMW,X1,Diesel,Manual,Used,Kandy,Available,Not Available,Available,Available,15905000
+2012,1200,142280,13,Suzuki,Swift,Petrol,Automatic,Used,Hambantota,Available,Available,Not Available,Available,1193000
+2011,1300,178592,14,Honda,Fit,Petrol,Automatic,Used,Kalutara,Available,Available,Available,Available,1291000
+2016,1500,98744,9,Toyota,Aqua,Petrol,Automatic,Used,Galle,Available,Available,Available,Available,2721000
+2020,2000,44137,5,Mercedes-Benz,C200,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,16619000
+2018,2100,95481,7,Mercedes-Benz,E300,Diesel,Automatic,Used,Ratnapura,Available,Not Available,Available,Available,14346000
+2021,1500,28769,4,Toyota,Corolla,Hybrid,Automatic,Used,Batticaloa,Available,Available,Available,Available,5353000
+2015,1200,73144,10,Nissan,March,Petrol,Automatic,Used,Kalutara,Available,Available,Available,Not Available,1739000
+2023,2000,22732,2,BMW,X1,Diesel,Automatic,Used,Colombo,Available,Available,Not Available,Not Available,20633000
+2010,1500,155045,15,Honda,City,Petrol,Automatic,Used,Hambantota,Available,Available,Available,Available,1366000
+2021,2000,54374,4,BMW,X1,Diesel,Automatic,Used,Kalutara,Available,Available,Available,Available,14133000
+2018,1500,67333,7,Honda,Vezel,Hybrid,Automatic,Used,Matara,Available,Available,Not Available,Available,6471000
+2021,1500,25826,4,Honda,City,Petrol,Automatic,Used,Kurunegala,Available,Available,Available,Available,4441000
+2014,1500,132047,11,MG,ZS,Petrol,Automatic,Used,Kandy,Available,Available,Available,Available,3403000
+2010,1000,234333,15,Micro,Trend,Petrol,Automatic,Used,Matara,Available,Not Available,Available,Available,800000
+2016,1200,61723,9,Nissan,Note,Hybrid,Automatic,Used,Anuradhapura,Available,Available,Not Available,Available,2839000
+2011,1500,274200,14,Toyota,Corolla,Petrol,Automatic,Reconditioned,Galle,Available,Available,Available,Available,1533000
+2021,2000,53867,4,Honda,CR-V,Petrol,Manual,Used,Matara,Available,Available,Not Available,Available,6692000
+2023,1500,18051,2,Toyota,Axio,Petrol,Manual,Reconditioned,Negombo,Available,Available,Not Available,Not Available,5588000
+2008,1500,108964,17,Toyota,Aqua,Petrol,Manual,Reconditioned,Jaffna,Available,Available,Available,Available,1345000
+2019,2000,39023,6,BMW,320i,Petrol,Manual,Used,Kalutara,Available,Available,Not Available,Available,10683000
+2015,1800,115101,10,Toyota,CHR,Hybrid,Automatic,Used,Jaffna,Available,Available,Available,Available,4816000
+2023,1500,26809,2,Toyota,Axio,Hybrid,Automatic,Used,Galle,Not Available,Available,Available,Available,5789000
+2020,1000,46249,5,Toyota,Vitz,Petrol,Manual,Used,Matara,Available,Available,Not Available,Available,2648000
+2013,1200,55515,12,Suzuki,Swift,Petrol,Automatic,Used,Jaffna,Not Available,Available,Not Available,Available,2078000
+2023,1800,13613,2,Toyota,CHR,Petrol,Automatic,Used,Gampaha,Available,Not Available,Available,Not Available,10017000
+2014,1500,135028,11,Toyota,Premio,Petrol,Manual,Used,Colombo,Not Available,Not Available,Available,Available,3423000
+2016,2000,62651,9,BMW,520d,Diesel,Automatic,Used,Gampaha,Available,Available,Available,Available,13871000
+2019,1000,78341,6,Toyota,Vitz,Petrol,Automatic,Used,Anuradhapura,Available,Available,Available,Available,2447000
+2013,2000,99958,12,Hyundai,Tucson,Petrol,Manual,Used,Anuradhapura,Available,Available,Not Available,Available,2895000
+2021,1500,45703,4,Toyota,Aqua,Hybrid,Automatic,Used,Kurunegala,Available,Available,Available,Not Available,4953000
+2015,1500,151057,10,Mitsubishi,Lancer,Petrol,Manual,Used,Hambantota,Available,Available,Available,Available,1573000
+2024,1500,11732,1,Toyota,Corolla,Hybrid,Automatic,Reconditioned,Jaffna,Available,Not Available,Available,Not Available,8618000
+2017,1000,74975,8,Toyota,Vitz,Petrol,Automatic,Used,Hambantota,Available,Available,Available,Available,2276000
+2022,1500,55929,3,Honda,Grace,Petrol,Automatic,Reconditioned,Kandy,Available,Available,Not Available,Available,5798000
+2024,660,16015,1,Suzuki,Wagon R,Hybrid,Automatic,Used,Negombo,Available,Available,Available,Not Available,4503000
+2012,1500,240726,13,Honda,City,Petrol,Manual,Used,Galle,Available,Available,Available,Available,1229000
+2013,660,146470,12,Suzuki,Hustler,Petrol,Automatic,Used,Kurunegala,Available,Available,Available,Available,1604000
+2020,1800,59730,5,Toyota,CHR,Petrol,Automatic,Used,Kurunegala,Available,Available,Available,Not Available,7456000
+2017,2000,28504,8,Mercedes-Benz,C200,Petrol,Automatic,Used,Negombo,Available,Available,Available,Available,14332000
+2019,660,96923,6,Suzuki,Hustler,Petrol,Tiptronic,Used,Gampaha,Available,Available,Available,Available,3062000
+2024,1500,709,1,Toyota,Corolla,Petrol,Automatic,Brand New,Colombo,Available,Available,Not Available,Available,11316000
+2009,1500,139917,16,Honda,City,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,1844000
+2023,1200,934,2,Mitsubishi,Attrage,Petrol,Tiptronic,Brand New,Galle,Available,Available,Available,Available,4105000
+2022,660,32013,3,Suzuki,Hustler,Petrol,Manual,Used,Kalutara,Available,Not Available,Available,Available,3799000
+2019,1200,76982,6,Suzuki,Swift,Petrol,Automatic,Used,Ratnapura,Available,Available,Available,Available,2411000
+2020,1500,78553,5,Toyota,Aqua,Hybrid,Automatic,Used,Kandy,Available,Available,Not Available,Available,4007000
+2019,1800,93822,6,Honda,Civic,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,5036000
+2018,2000,87547,7,Honda,CR-V,Petrol,Automatic,Used,Colombo,Available,Available,Not Available,Not Available,8135000
+2020,1500,85644,5,Mitsubishi,Xpander,Petrol,Manual,Used,Colombo,Available,Available,Available,Available,7057000
+2023,1600,20174,2,Hyundai,Elantra,Petrol,Automatic,Used,Kalutara,Available,Available,Available,Available,4298000
+2017,1300,64400,8,Honda,Fit,Petrol,Automatic,Used,Galle,Available,Available,Not Available,Available,2754000
+2019,2000,74378,6,BMW,X1,Petrol,Automatic,Used,Colombo,Available,Not Available,Available,Available,14526000
+2012,1800,212571,13,Honda,Civic,Hybrid,Automatic,Used,Galle,Available,Available,Available,Available,2286000
+2023,1800,19786,2,Toyota,Prius,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Available,10243000
+2023,2000,6731,2,Honda,CR-V,Petrol,Automatic,Used,Anuradhapura,Not Available,Available,Available,Available,9819000
+2019,1200,50342,6,Suzuki,Swift,Petrol,Manual,Used,Gampaha,Available,Available,Available,Available,2802000
+2008,1000,157301,17,Toyota,Vitz,Petrol,Automatic,Used,Gampaha,Available,Available,Available,Not Available,1230000
+2016,1200,133860,9,Nissan,Note,Hybrid,Tiptronic,Used,Gampaha,Available,Available,Not Available,Available,3017000
+2024,1600,18080,1,Hyundai,Elantra,Petrol,Manual,Used,Colombo,Available,Available,Available,Available,5030000
+2012,1800,109451,13,Toyota,CHR,Hybrid,Automatic,Used,Colombo,Not Available,Available,Not Available,Not Available,4856000
+2010,2800,110129,15,Toyota,Land Cruiser Prado,Diesel,Manual,Used,Colombo,Available,Available,Available,Available,10809000
+2017,0,92946,8,Nissan,Leaf,Electric,Automatic,Used,Colombo,Available,Available,Available,Available,3829000
+2015,1000,43401,10,Micro,Panda,Petrol,Automatic,Used,Gampaha,Available,Available,Available,Available,994000
+2021,800,52412,4,Suzuki,Alto,Petrol,Manual,Used,Colombo,Available,Not Available,Available,Not Available,2134000
+2012,1500,147459,13,Honda,Vezel,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,3912000
+2018,1000,100479,7,Micro,VXI,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,1517000
+2022,1800,46816,3,Toyota,Prius,Hybrid,Automatic,Used,Gampaha,Available,Not Available,Not Available,Not Available,8589000
+2020,1200,54052,5,Mitsubishi,Attrage,Petrol,Manual,Used,Colombo,Not Available,Available,Not Available,Available,2864000
+2018,660,103550,7,Suzuki,Hustler,Hybrid,Automatic,Used,Ratnapura,Available,Not Available,Not Available,Not Available,3093000
+2018,3200,81322,7,Mitsubishi,Montero,Diesel,Automatic,Reconditioned,Kurunegala,Not Available,Available,Available,Available,12397000
+2022,3200,11537,3,Mitsubishi,Montero,Diesel,Manual,Used,Kandy,Available,Not Available,Available,Available,14211000
+2021,2000,25163,4,Mercedes-Benz,C200,Petrol,Tiptronic,Used,Ratnapura,Available,Available,Available,Available,14041000
+2015,1800,97507,10,Honda,Civic,Petrol,Manual,Used,Kalutara,Available,Available,Available,Available,2916000
+2009,2800,189234,16,Toyota,Land Cruiser Prado,Diesel,Automatic,Used,Nuwara Eliya,Available,Available,Available,Available,7553000
+2023,660,1998,2,Suzuki,Wagon R,Hybrid,Automatic,Brand New,Colombo,Available,Available,Available,Not Available,6206000
+2015,2000,35779,10,BMW,320i,Petrol,Automatic,Used,Nuwara Eliya,Available,Not Available,Not Available,Available,8914000
+2011,660,157637,14,Suzuki,Hustler,Hybrid,Automatic,Used,Negombo,Available,Not Available,Available,Available,1351000
+2023,660,25472,2,Suzuki,Spacia,Petrol,Automatic,Used,Kurunegala,Not Available,Available,Available,Available,3622000
+2013,1500,165125,12,Toyota,Corolla,Petrol,Automatic,Reconditioned,Galle,Available,Available,Available,Available,2647000
+2015,800,37904,10,Suzuki,Alto,Petrol,Automatic,Used,Kalutara,Available,Not Available,Available,Available,1332000
+2009,0,288712,16,Nissan,Leaf,Electric,Automatic,Used,Nuwara Eliya,Available,Available,Available,Available,1263000
+2013,1000,169188,12,Micro,Trend,Petrol,Automatic,Used,Kalutara,Not Available,Available,Available,Available,820000
+2011,1500,205207,14,Mitsubishi,Xpander,Petrol,Manual,Used,Colombo,Available,Available,Available,Available,2244000
+2012,1500,207301,13,Mitsubishi,Lancer,Petrol,Manual,Used,Galle,Not Available,Available,Available,Not Available,994000
+2013,3200,151401,12,Mitsubishi,Montero,Diesel,Automatic,Used,Kurunegala,Available,Available,Available,Available,7094000
+2022,1200,35031,3,Suzuki,Swift,Petrol,Automatic,Reconditioned,Gampaha,Available,Available,Available,Available,5205000
+2013,1800,179139,12,Honda,Civic,Petrol,Automatic,Used,Jaffna,Not Available,Available,Available,Available,2247000
+2021,2000,42849,4,Mitsubishi,Outlander,Hybrid,Automatic,Used,Gampaha,Available,Available,Available,Available,11017000
+2012,1800,79191,13,Honda,Civic,Hybrid,Automatic,Used,Batticaloa,Available,Available,Available,Not Available,2862000
+2018,1200,64700,7,Suzuki,Swift,Petrol,Manual,Used,Hambantota,Available,Available,Available,Available,2065000
+2023,1000,2133,2,Toyota,Vitz,Petrol,Automatic,Brand New,Colombo,Available,Available,Available,Available,5405000
+2020,660,37759,5,Suzuki,Hustler,Hybrid,Automatic,Used,Batticaloa,Available,Available,Available,Available,3580000
+2022,1500,28955,3,Toyota,Aqua,Petrol,Automatic,Used,Galle,Available,Available,Available,Available,4279000
+2023,660,23821,2,Suzuki,Wagon R,Hybrid,Automatic,Used,Colombo,Available,Available,Available,Available,4307000
+2021,1800,22774,4,Honda,Civic,Hybrid,Automatic,Used,Hambantota,Available,Available,Available,Not Available,7847000
+2011,1300,88052,14,Honda,Fit,Petrol,Automatic,Used,Colombo,Available,Not Available,Not Available,Not Available,1903000
+2022,1500,38920,3,Toyota,Axio,Hybrid,Tiptronic,Used,Gampaha,Available,Available,Not Available,Available,5840000
+2015,1800,99643,10,Toyota,CHR,Hybrid,Automatic,Used,Ratnapura,Available,Available,Available,Available,5415000
+2013,1800,119714,12,Toyota,Prius,Hybrid,Automatic,Used,Gampaha,Available,Available,Available,Available,3715000
+2023,1500,1826,2,Toyota,Axio,Petrol,Automatic,Brand New,Colombo,Available,Available,Available,Available,9292000
+2012,0,92385,13,Nissan,Leaf,Electric,Automatic,Used,Matara,Available,Not Available,Available,Available,1905000
+2015,1500,56682,10,Honda,City,Petrol,Manual,Used,Kandy,Available,Available,Available,Available,2388000
+2023,660,37896,2,Suzuki,Spacia,Petrol,Automatic,Used,Kalutara,Available,Available,Available,Available,3995000
+2020,1600,59479,5,Mercedes-Benz,A180,Petrol,Automatic,Used,Colombo,Available,Available,Available,Available,13459000
+2021,1000,64330,4,Toyota,Raize,Petrol,Automatic,Used,Negombo,Available,Available,Available,Available,5339000
+2024,1800,1500,1,Toyota,Prius,Hybrid,Automatic,Used,Galle,Available,Available,Available,Available,6700000
+2011,1000,173629,14,Micro,Panda,Petrol,Automatic,Used,Jaffna,Available,Available,Available,Available,800000
+2016,1500,53657,9,Honda,City,Petrol,Automatic,Used,Negombo,Available,Available,Available,Available,3211000
+2013,1500,85491,12,Toyota,Axio,Petrol,Manual,Used,Ratnapura,Available,Available,Available,Available,2222000
+2019,1800,41780,6,Toyota,CHR,Petrol,Tiptronic,Used,Kalutara,Available,Available,Available,Not Available,6604000
+2016,1500,104926,9,MG,ZS,Petrol,Automatic,Used,Colombo,Available,Not Available,Available,Available,4868000
+2021,1500,38475,4,Toyota,Premio,Hybrid,Automatic,Used,Colombo,Not Available,Not Available,Available,Available,8444000
+2020,660,51384,5,Suzuki,Every,Petrol,Automatic,Used,Galle,Available,Available,Available,Available,2563000
+2009,800,188738,16,Suzuki,Alto,Petrol,Automatic,Used,Colombo,Not Available,Not Available,Available,Not Available,803000
+2012,1500,75787,13,Mitsubishi,Xpander,Petrol,Automatic,Reconditioned,Colombo,Available,Available,Available,Available,4745000
