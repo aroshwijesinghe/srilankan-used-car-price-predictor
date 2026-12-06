@@ -16,6 +16,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 ASSETS = Path(__file__).resolve().parent / "assets"
 
+# Bump this when forcing Streamlit Cloud to pick up UI changes.
+APP_UI_VERSION = "2026-03-22-ui3"
+
 from predict import predict_price  # noqa: E402
 
 BRAND_MODELS = {
@@ -772,7 +775,7 @@ def render_hero(title: str, subtitle: str, show_steps: bool = False) -> None:
     st.markdown(
         f"""
         <div class="hero-shell">
-          <div class="hero-kicker">Sri Lanka · Used cars · LKR</div>
+          <div class="hero-kicker">Sri Lanka · Used cars · LKR · UI {APP_UI_VERSION}</div>
           <h1 class="hero-title">{title}</h1>
           <p class="hero-sub">{subtitle}</p>
           {steps}
