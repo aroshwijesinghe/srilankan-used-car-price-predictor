@@ -1,0 +1,24 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+.optuna/
+catboost_info/
+mlruns/
+.streamlit/secrets.toml
+
+# Keep trained models in repo for easy deployment unless they are huge
+# Uncomment to ignore:
+# models/*.joblib
+
+
+# Keep local-only (not for GitHub)
+final presentation/
