@@ -1,13 +1,13 @@
-Model,Split,RMSE (LKR),MAE (LKR),MedAE (LKR),R2,MAPE (%)
-lightgbm,test,685374.44,450639.74,280230.91,0.9676,10.13
-lightgbm,validation,682203.46,416944.47,246110.61,0.967,9.8
-catboost,test,586665.39,380086.6,248716.81,0.9763,8.87
-catboost,validation,611316.06,353729.98,213284.77,0.9735,8.65
-voting_ensemble,test,605350.42,387899.38,247509.74,0.9747,8.62
-voting_ensemble,validation,618869.35,359365.88,211030.12,0.9729,8.43
-stacking_ensemble,test,586148.17,378937.72,242003.4,0.9763,8.73
-stacking_ensemble,validation,606908.76,352079.83,216405.86,0.9739,8.54
-linear_regression,test,1229018.11,846270.22,593223.27,0.8958,29.99
-linear_regression,validation,1285967.43,867387.62,620233.45,0.8829,32.26
-decision_tree,test,1225682.29,839284.83,567033.33,0.8964,19.56
-decision_tree,validation,1414777.65,914857.17,587705.56,0.8583,21.91
+Model,Split,RMSE (LKR),MAE (LKR),R2,MAPE (%)
+linear_regression,validation,1285967.43,867387.62,0.8829,32.26
+decision_tree,validation,1414777.65,914857.17,0.8583,21.91
+lightgbm,validation,687101.67,388903.25,0.9666,9.04
+catboost,validation,610939.19,352606.26,0.9736,8.46
+voting_ensemble,validation,627291.23,354241.63,0.9721,8.19
+stacking_ensemble,validation,611499.64,351558.36,0.9735,8.37
+linear_regression,test,1229018.11,846270.22,0.8958,29.99
+decision_tree,test,1225682.29,839284.83,0.8964,19.56
+lightgbm,test,627508.39,402994.27,0.9728,9.22
+catboost,test,579714.29,367111.88,0.9768,8.42
+voting_ensemble,test,582150.08,368638.01,0.9766,8.38
+stacking_ensemble,test,575500.24,365236.96,0.9772,8.35
