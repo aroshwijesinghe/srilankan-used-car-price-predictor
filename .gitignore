@@ -22,3 +22,7 @@ mlruns/
 
 # Keep local-only (not for GitHub)
 final presentation/
+
+# Local Moodle upload pack (keep off GitHub)
+moodle_submission/
+
