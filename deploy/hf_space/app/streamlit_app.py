@@ -198,6 +198,20 @@ html, body, [class*="css"] {{
   right: 1rem;
 }}
 
+/* Hide Streamlit Deploy button only */
+.stDeployButton,
+.stAppDeployButton,
+[data-testid="stAppDeployButton"],
+div[data-testid="stToolbar"] [data-testid="stAppDeployButton"] {{
+  display: none !important;
+  visibility: hidden !important;
+  width: 0 !important;
+  height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+}}
+
 .block-container {{
   padding-top: 1.4rem !important;
   padding-bottom: 2.5rem !important;
@@ -352,9 +366,103 @@ h1, h2, h3, .hero-title {{
   padding: 1.4rem 0.8rem 0.6rem;
 }}
 
-.empty-result .big {{
-  font-size: 2.4rem;
-  margin-bottom: 0.35rem;
+.anim-stage {{
+  width: 88px;
+  height: 64px;
+  margin: 0.15rem auto 0.85rem;
+  position: relative;
+  overflow: hidden;
+}}
+
+.anim-road {{
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 10px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(240, 194, 122, 0.55), transparent);
+}}
+
+.anim-road::before,
+.anim-road::after {{
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 18px;
+  height: 2px;
+  background: rgba(255, 248, 238, 0.45);
+  animation: road-dash 1.35s linear infinite;
+}}
+
+.anim-road::before {{ left: -20px; }}
+.anim-road::after {{ left: 30px; animation-delay: 0.45s; }}
+
+.anim-car {{
+  width: 54px;
+  height: 28px;
+  margin: 12px auto 0;
+  position: relative;
+  animation: car-bob 1.8s ease-in-out infinite;
+}}
+
+.anim-car svg {{
+  width: 100%;
+  height: 100%;
+  display: block;
+  filter: drop-shadow(0 4px 10px rgba(232, 180, 95, 0.28));
+}}
+
+.anim-pulse-ring {{
+  position: absolute;
+  left: 50%;
+  top: 42%;
+  width: 70px;
+  height: 70px;
+  margin: -35px 0 0 -35px;
+  border-radius: 50%;
+  border: 1px solid rgba(240, 194, 122, 0.28);
+  animation: pulse-ring 2.2s ease-out infinite;
+  pointer-events: none;
+}}
+
+.price-ready-anim {{
+  width: 42px;
+  height: 42px;
+  margin: 0 auto 0.65rem;
+  border-radius: 50%;
+  border: 2px solid rgba(240, 194, 122, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: ready-pop 0.55s ease-out;
+  background: rgba(240, 194, 122, 0.12);
+}}
+
+.price-ready-anim svg {{
+  width: 20px;
+  height: 20px;
+}}
+
+@keyframes car-bob {{
+  0%, 100% {{ transform: translateY(0); }}
+  50% {{ transform: translateY(-4px); }}
+}}
+
+@keyframes road-dash {{
+  from {{ transform: translateX(0); opacity: 0.2; }}
+  20% {{ opacity: 0.8; }}
+  to {{ transform: translateX(110px); opacity: 0.15; }}
+}}
+
+@keyframes pulse-ring {{
+  0% {{ transform: scale(0.55); opacity: 0.55; }}
+  100% {{ transform: scale(1.15); opacity: 0; }}
+}}
+
+@keyframes ready-pop {{
+  0% {{ transform: scale(0.7); opacity: 0; }}
+  70% {{ transform: scale(1.08); opacity: 1; }}
+  100% {{ transform: scale(1); opacity: 1; }}
 }}
 
 div[data-testid="stMetric"] {{
@@ -706,7 +814,19 @@ def render_prediction_panel(metrics: dict | None) -> None:
         st.markdown(
             """
             <div class="panel empty-result">
-              <div class="big">🚗</div>
+              <div class="anim-stage" aria-hidden="true">
+                <div class="anim-pulse-ring"></div>
+                <div class="anim-car">
+                  <svg viewBox="0 0 64 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8 22h48l-4-11a6 6 0 0 0-5.6-3.8H17.6A6 6 0 0 0 12 11L8 22Z" fill="#e8b45f"/>
+                    <path d="M16 11.2 19.5 5h25L48 11.2" stroke="#ffe7bf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="18" cy="23.5" r="3.4" fill="#0c121c" stroke="#f3f6fb" stroke-width="1.8"/>
+                    <circle cx="46" cy="23.5" r="3.4" fill="#0c121c" stroke="#f3f6fb" stroke-width="1.8"/>
+                    <path d="M25 8.5h14" stroke="#162032" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div class="anim-road"></div>
+              </div>
               <p><strong>No prediction yet</strong></p>
               <p>Fill vehicle details on the left — or tap a quick example — then press
               <strong>Predict price</strong>.</p>
@@ -721,13 +841,19 @@ def render_prediction_panel(metrics: dict | None) -> None:
                     ["brand", "model", "year_of_manufacture", "district", "price_lkr"]
                 ]
                 sample["price_lkr"] = sample["price_lkr"].map(lambda x: f"Rs. {x:,.0f}")
-                st.dataframe(sample, width="stretch", hide_index=True)
+                st.dataframe(sample, use_container_width=True, hide_index=True)
         return
 
     age = 2025 - int(payload["year_of_manufacture"])
     st.markdown(
         f"""
         <div class="price-card">
+          <div class="price-ready-anim" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 12.5 9.5 17 19 7.5" stroke="#ffe7bf" stroke-width="2.4"
+                stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
           <div class="price-label">Estimated fair listing price</div>
           <div class="price-value">{format_lkr(result["predicted_price_lkr"])}</div>
           <div class="price-meta">
@@ -763,7 +889,7 @@ def render_prediction_panel(metrics: dict | None) -> None:
     st.button(
         "View more — ML evaluation & insights",
         type="secondary",
-        width="stretch",
+        use_container_width=True,
         on_click=go_to_insights,
         key="view_more_btn",
     )
@@ -784,7 +910,7 @@ def render_predict_page(metrics: dict | None) -> None:
         with col:
             st.button(
                 example["label"],
-                width="stretch",
+                use_container_width=True,
                 key=f"ex_{example['label']}",
                 on_click=apply_example,
                 args=(example,),
@@ -879,7 +1005,7 @@ def render_predict_page(metrics: dict | None) -> None:
             f"{int(mileage):,} km · {age} yr · {district}"
         )
 
-        predict_clicked = st.button("Predict price", type="primary", width="stretch")
+        predict_clicked = st.button("Predict price", type="primary", use_container_width=True)
 
         if predict_clicked:
             payload = {
@@ -902,7 +1028,7 @@ def render_predict_page(metrics: dict | None) -> None:
                     result = predict_price(payload)
                 st.session_state.last_result = result
                 st.session_state.last_payload = payload
-                st.toast("Price ready", icon="✅")
+                st.toast("Price ready")
             except FileNotFoundError:
                 st.session_state.last_result = None
                 st.session_state.last_payload = None
@@ -940,7 +1066,7 @@ def render_insights_page(metrics: dict | None) -> None:
     with top_r:
         st.write("")
         st.write("")
-        st.button("← Back to predictor", width="stretch", on_click=go_to_predict)
+        st.button("← Back to predictor", use_container_width=True, on_click=go_to_predict)
 
     if st.session_state.last_result and st.session_state.last_payload:
         payload = st.session_state.last_payload
@@ -975,13 +1101,13 @@ def render_insights_page(metrics: dict | None) -> None:
         if test_matrix is not None:
             if metrics and metrics["best_model"] in set(test_matrix["Model"]):
                 st.caption(f"Selected by validation RMSE: `{metrics['best_model']}`")
-            st.dataframe(format_metric_table(test_matrix), width="stretch", hide_index=True)
+            st.dataframe(format_metric_table(test_matrix), use_container_width=True, hide_index=True)
         else:
             st.warning("evaluation_matrix_test.csv not found. Run `python src/evaluate.py`.")
 
         if full_matrix is not None:
             st.markdown("#### Validation + test matrix")
-            st.dataframe(format_metric_table(full_matrix), width="stretch", hide_index=True)
+            st.dataframe(format_metric_table(full_matrix), use_container_width=True, hide_index=True)
 
         if metrics:
             best_name = metrics["best_model"]
@@ -1051,9 +1177,9 @@ RMSE/MAE keep the business meaning (money).
                     },
                 ]
             )
-            st.dataframe(format_metric_table(compare), width="stretch", hide_index=True)
+            st.dataframe(format_metric_table(compare), use_container_width=True, hide_index=True)
         elif baseline_df is not None:
-            st.dataframe(baseline_df, width="stretch", hide_index=True)
+            st.dataframe(baseline_df, use_container_width=True, hide_index=True)
 
         st.markdown(
             """
@@ -1070,7 +1196,7 @@ interactions as well as boosted trees.
 
         fig_path = ROOT / "reports" / "figures" / "05_baseline_vs_selected.png"
         if fig_path.exists():
-            st.image(str(fig_path), width="stretch")
+            st.image(str(fig_path), use_container_width=True)
 
     with tabs[3]:
         st.subheader("Diagnostics & exploratory charts")
@@ -1082,7 +1208,7 @@ interactions as well as boosted trees.
                 with col:
                     st.markdown(f"**{title}**")
                     if path.exists():
-                        st.image(str(path), width="stretch")
+                        st.image(str(path), use_container_width=True)
                         st.caption(caption)
                     else:
                         st.warning(f"Missing: `{fname}`")
@@ -1139,9 +1265,10 @@ interactions as well as boosted trees.
 
 
 def main() -> None:
+    favicon = ASSETS / "favicon.svg"
     st.set_page_config(
         page_title="Sri Lanka Used Car Price Predictor",
-        page_icon="🚗",
+        page_icon=str(favicon) if favicon.exists() else None,
         layout="wide",
         initial_sidebar_state="collapsed",
     )

@@ -76,11 +76,26 @@ streamlit run app/streamlit_app.py
 - Main file: `app/streamlit_app.py`
 - Python: 3.12 recommended
 - System packages: `packages.txt` (`libgomp1` for LightGBM)
+- Theme / toolbar: `.streamlit/config.toml` (dark theme, minimal toolbar, Deploy button hidden in-app)
+
+Pushing to `main` triggers a Cloud rebuild. After UI changes, confirm the app reboot finishes on the Streamlit dashboard.
 
 ### Hugging Face
 - Dataset: https://huggingface.co/datasets/AroshN/sri-lanka-used-car-listings
 - Model: https://huggingface.co/AroshN/sri-lanka-used-car-price-model
 - Optional Space helpers: `deploy/hf_space/` (Docker Spaces currently require HF PRO)
+
+Refresh the Space staging bundle (no token required):
+```bash
+python deploy/publish_to_hf.py --stage-only
+```
+
+Publish dataset / Space / model (needs a write token):
+```bash
+# PowerShell
+$env:HF_TOKEN = "hf_..."
+python deploy/publish_to_hf.py
+```
 
 ## License
 MIT

@@ -38,21 +38,34 @@ def stage_space() -> None:
         shutil.rmtree(SPACE_STAGING)
     SPACE_STAGING.mkdir(parents=True)
 
-    # App + inference + model artifacts needed at runtime
+    # App + inference + model + evaluation artifacts needed at runtime
     copies = [
         (ROOT / "app" / "streamlit_app.py", SPACE_STAGING / "app" / "streamlit_app.py"),
         (ROOT / "app" / "assets" / "app_bg_car.jpg", SPACE_STAGING / "app" / "assets" / "app_bg_car.jpg"),
+        (ROOT / "app" / "assets" / "favicon.svg", SPACE_STAGING / "app" / "assets" / "favicon.svg"),
         (ROOT / "src" / "predict.py", SPACE_STAGING / "src" / "predict.py"),
         (ROOT / "src" / "__init__.py", SPACE_STAGING / "src" / "__init__.py"),
         (ROOT / "models" / "price_model.joblib", SPACE_STAGING / "models" / "price_model.joblib"),
         (ROOT / "models" / "preprocessor.joblib", SPACE_STAGING / "models" / "preprocessor.joblib"),
         (ROOT / ".streamlit" / "config.toml", SPACE_STAGING / ".streamlit" / "config.toml"),
+        (ROOT / "reports" / "metrics.json", SPACE_STAGING / "reports" / "metrics.json"),
+        (ROOT / "reports" / "evaluation_matrix.csv", SPACE_STAGING / "reports" / "evaluation_matrix.csv"),
+        (ROOT / "reports" / "evaluation_matrix_test.csv", SPACE_STAGING / "reports" / "evaluation_matrix_test.csv"),
+        (ROOT / "reports" / "baseline_vs_selected.csv", SPACE_STAGING / "reports" / "baseline_vs_selected.csv"),
+        (ROOT / "reports" / "EVALUATION_EXPLAINED.md", SPACE_STAGING / "reports" / "EVALUATION_EXPLAINED.md"),
+        (ROOT / "data" / "processed" / "cleaned_listings.csv", SPACE_STAGING / "data" / "processed" / "cleaned_listings.csv"),
     ]
     for src, dst in copies:
         if not src.exists():
             raise FileNotFoundError(f"Required file missing: {src}")
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(src, dst)
+
+    figures_src = ROOT / "reports" / "figures"
+    figures_dst = SPACE_STAGING / "reports" / "figures"
+    figures_dst.mkdir(parents=True, exist_ok=True)
+    for fig in figures_src.glob("*.png"):
+        shutil.copy2(fig, figures_dst / fig.name)
 
     # Slim runtime deps for the Space
     (SPACE_STAGING / "requirements.txt").write_text(
@@ -206,6 +219,11 @@ Trained stacking / ensemble artifact for predicting used-car listing prices in L
 
 
 def main() -> None:
+    if len(sys.argv) > 1 and sys.argv[1] in {"--stage-only", "stage"}:
+        stage_space()
+        print(f"Staged Space files in: {SPACE_STAGING}")
+        return
+
     token = require_token()
     api = HfApi(token=token)
     info = whoami(token=token)
