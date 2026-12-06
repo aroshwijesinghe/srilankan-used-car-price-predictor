@@ -1,0 +1,5 @@
+Metric,Linear Regression,Selected Ensemble
+RMSE (LKR),1229018.11,586148.17
+MAE (LKR),846270.22,378937.72
+MAPE (%),29.99,8.73
+R2,0.8958,0.9763
