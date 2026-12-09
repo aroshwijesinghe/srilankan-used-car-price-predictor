@@ -81,46 +81,148 @@ Listing prices are estimates, not confirmed sale prices, and are not a formal ve
 - **Selection:** lowest validation RMSE, then report held-out test metrics
 - **Artifacts:** `models/price_model.joblib` (selected model, preprocessor, and the full model bundle)
 
-## Getting started
+## How to run
+
+The clone already contains the dataset, the trained model, and the report files. Local prediction does not use a database or any environment variables.
+
+### Prerequisites
+
+- **Python 3.10 or newer.** `numpy==2.2.6` in [`requirements.txt`](requirements.txt) requires Python >= 3.10. `streamlit==1.41.1` also excludes Python 3.9.7. The Hugging Face image pins Python 3.11 in [`deploy/hf_space/Dockerfile`](deploy/hf_space/Dockerfile).
+- **Git.**
+- **Linux only:** the OpenMP library `libgomp1`. LightGBM loads `libgomp.so.1`. Streamlit Community Cloud installs it from [`packages.txt`](packages.txt). Windows wheels ship their own OpenMP runtime.
+
+Pinned runtime libraries in `requirements.txt`: NumPy 2.2.6, pandas 2.2.3, scikit-learn 1.6.1, LightGBM 4.5.0, CatBoost 1.2.10, joblib 1.4.2, Streamlit 1.41.1.
+
+### 1. Clone
+
+```bash
+git clone https://github.com/aroshwijesinghe/srilankan-used-car-price-predictor.git
+cd srilankan-used-car-price-predictor
+```
+
+Run every later command from this directory.
+
+### 2. Install dependencies
+
+macOS and Linux:
 
 ```bash
 python -m venv .venv
-
-# Windows PowerShell
-.venv\Scripts\Activate.ps1
-
-# macOS / Linux
-# source .venv/bin/activate
-
+source .venv/bin/activate
 pip install -r requirements.txt
-# training, charts, and the slide deck also need:
+```
+
+Windows Command Prompt (`python` can be `py` when the `python` command is not on PATH):
+
+```bat
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+Windows PowerShell:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
+
+If PowerShell refuses to run `Activate.ps1`, use Command Prompt and `.venv\Scripts\activate` instead. That batch file does not depend on the execution policy.
+
+`requirements.txt` is enough to run the app, `src/predict.py`, and `tests/test_smoke.py`. Training, charts, the slide deck, and Hugging Face publishing also need:
+
+```bash
 pip install -r requirements-dev.txt
 ```
 
-Run the app locally (uses the checked-in model; no retraining required):
+That file includes `requirements.txt` plus matplotlib, seaborn, Optuna, PyYAML, python-pptx, tabulate, and huggingface_hub. `packages.txt` is an apt package list for Streamlit Cloud, not a pip file.
+
+### 3. Model and data
+
+Nothing else to download. The app loads [`models/price_model.joblib`](models/price_model.joblib) (selected model, preprocessor, and the full model bundle). Listings are already in [`data/raw/`](data/raw/) and [`data/processed/`](data/processed/).
+
+### 4. Start the app
 
 ```bash
 streamlit run app/streamlit_app.py
 ```
 
-Smoke-check inference:
+Open **http://localhost:8501**. Streamlit's default port is 8501, and [`.streamlit/config.toml`](.streamlit/config.toml) does not change it. That file sets `headless = true`, so the process does not open a browser. The first launch prints a usage-statistics notice.
+
+The browser tab title is **Sri Lanka Used Car Price Predictor**. The page heading is **Used Car Price Predictor**, with quick examples (Toyota Aqua · Colombo, Suzuki Alto · Gampaha, Nissan Leaf · Kandy) and a **Predict price** button. The form opens on a 2015 Toyota Aqua, hybrid, automatic, 63,000 km, Colombo. After you predict, the page shows an estimated fair listing price in rupees and lakhs, the model name, and an uncertainty band from the selected model's test MAE.
+
+### 5. Tests
 
 ```bash
 python tests/test_smoke.py
 python src/predict.py
 ```
 
-Reproduce training and reports:
+`tests/test_smoke.py` checks that `models/price_model.joblib` exists, that a sample prediction returns a price, and that `app/streamlit_app.py` does not use `width="stretch"`. It prints `All smoke tests passed.` The repository does not depend on pytest; run the file with Python.
+
+`python src/predict.py` prints a price dict for a sample 2018 Toyota Aqua in Colombo. With the checked-in artifact the model name is `catboost`.
+
+### 6. Optional: regenerate data, retrain, and rebuild reports
+
+Skip this section to use the checked-in model. These commands overwrite files in `data/`, `models/`, and `reports/`. Install `requirements-dev.txt` first, and stay in the repository root.
 
 ```bash
 python src/generate_dataset.py
 python src/train.py
-python src/sync_reports_from_metrics.py
 python src/evaluate.py
+python src/sync_reports_from_metrics.py
 python src/build_presentation.py
 ```
 
-`packages.txt` (`libgomp1`) is the Streamlit Cloud system dependency for LightGBM. App theme: [`.streamlit/config.toml`](.streamlit/config.toml). The Hugging Face image uses Python 3.11 (`deploy/hf_space/Dockerfile`).
+- `src/generate_dataset.py` writes `data/raw/sri_lanka_used_car_listings.csv`. The default is `--n-rows 4500`, and the random generator is seeded (`numpy` Generator seed 42). `--output` is relative to the current directory.
+- `src/train.py` cleans that CSV (the same step as `python src/preprocess.py`), tunes LightGBM for 25 Optuna trials and CatBoost for 20, fits the voting and stacking ensembles, and writes `models/price_model.joblib`, `models/best_model.joblib`, `models/preprocessor.joblib`, and `reports/metrics.json`. The Optuna studies have no sampler seed, so a new run can choose different hyperparameters, select a different model, and change the scores in the Results section.
+- `src/evaluate.py` redraws `reports/figures/*.png`, rewrites `reports/EVALUATION_EXPLAINED.md`, and writes the evaluation CSVs with a MedAE column. It needs `tabulate` (pulled in by `requirements-dev.txt`) because it calls `DataFrame.to_markdown()`.
+- `src/sync_reports_from_metrics.py` rewrites those three CSVs from `reports/metrics.json` only: no MedAE column, and the baseline column is named `Selected Model`. That is the CSV layout committed in this repo. Running it after `evaluate.py` replaces the CSVs evaluate just wrote. It does not redraw the figures.
+- `src/build_presentation.py` rebuilds `reports/presentation/ML_Assignment_Presentation.pptx` and `.pdf` from the metrics, figures, and the screenshots already in `reports/presentation/screenshots/`. It also copies them into `moodle_submission/`, which is gitignored.
+
+### 7. Optional: Hugging Face and Docker
+
+Stage the Space bundle locally. This deletes and recreates [`deploy/hf_space/`](deploy/hf_space/). The README it writes is the short template inside `deploy/publish_to_hf.py`, which drops the extra paragraphs currently committed in `deploy/hf_space/README.md`.
+
+```bash
+python deploy/publish_to_hf.py --stage-only
+```
+
+Upload the dataset, model, and Space. Create a write token at https://huggingface.co/settings/tokens and pass it as `HF_TOKEN` or `HUGGINGFACE_HUB_TOKEN`. The app never reads this token.
+
+```bash
+# macOS / Linux
+export HF_TOKEN="hf_..."
+
+# Windows PowerShell
+# $env:HF_TOKEN = "hf_..."
+
+# Windows Command Prompt
+# set HF_TOKEN=hf_...
+
+python deploy/publish_to_hf.py
+```
+
+`deploy/publish_to_hf.py` imports `huggingface_hub` (in `requirements-dev.txt`, minimum 0.25.0, which is the first release that provides `huggingface_hub.errors`). Docker Spaces need Hugging Face PRO; on a free account the script skips the Space with HTTP 402 and still uploads the dataset and model. The public demo is the Streamlit Cloud app.
+
+To run the staged image yourself, from `deploy/hf_space/` (Python 3.11, container port 7860):
+
+```bash
+docker build -t sri-lanka-used-car-price .
+docker run --rm -p 7860:7860 sri-lanka-used-car-price
+```
+
+Then open **http://localhost:7860**.
+
+### Troubleshooting
+
+- **`ImportError: libgomp.so.1: cannot open shared object file` on Linux.** Install the package named in `packages.txt`: `sudo apt-get install -y libgomp1`.
+- **`generate_dataset.py` writes the CSV somewhere else, and training still uses the old file.** Its default `--output` is `data/raw/sri_lanka_used_car_listings.csv` relative to the current directory. `train.py` always reads that path under the repository root. Run the generator from the repository root.
+- **`ModuleNotFoundError: No module named 'preprocess'`.** `src/train.py` imports its sibling with `from preprocess import prepare_splits`. Run `python src/train.py`. `python -m src.train` does not put `src/` on the import path, so that form fails.
+- **The app says `Model artifact not found. Run python src/train.py first.`** `models/price_model.joblib` is missing. A normal clone includes it. Restore the file, or train a new one with `python src/train.py`.
+- **`src/evaluate.py` or `src/train.py` prints `FutureWarning: 'force_all_finite' was renamed to 'ensure_all_finite'`.** scikit-learn 1.6 emits that while loading the saved LightGBM and CatBoost estimators. The scripts continue. `evaluate.py` is done when it prints `Wrote ... EVALUATION_EXPLAINED.md`.
+- **`python deploy/publish_to_hf.py` exits with `Missing HF_TOKEN`.** Set `HF_TOKEN` or `HUGGINGFACE_HUB_TOKEN` to a write token. `--stage-only` does not need a token.
 
 ## Project structure
 
@@ -142,7 +244,7 @@ src/build_presentation.py     # Rebuild the PPTX
 deploy/                       # Hugging Face dataset, model, and Space bundle
 tests/test_smoke.py           # Inference and app smoke checks
 requirements.txt              # App and training libraries
-requirements-dev.txt          # Optuna, plots, python-pptx
+requirements-dev.txt          # Optuna, plots, slides, tabulate, huggingface_hub
 packages.txt                  # Streamlit Cloud system packages
 ```
 
@@ -160,14 +262,9 @@ packages.txt                  # Streamlit Cloud system packages
 
 ### Deployment
 
-Streamlit Community Cloud is the primary demo: branch `main`, entrypoint `app/streamlit_app.py`, system packages from `packages.txt`.
+Streamlit Community Cloud is the primary demo: branch `main`, entrypoint `app/streamlit_app.py`, Python dependencies from `requirements.txt`, system package `libgomp1` from `packages.txt`.
 
-Hugging Face hosts the dataset and model. The Docker Space is staged under `deploy/hf_space/` and is not running on the free tier (Docker Spaces need HF PRO). Stage or publish with:
-
-```bash
-python deploy/publish_to_hf.py --stage-only
-python deploy/publish_to_hf.py   # requires a write token
-```
+Hugging Face hosts the dataset and model. The Docker Space under `deploy/hf_space/` is not running on the free tier (Docker Spaces need HF PRO). Staging and publishing commands are in [How to run](#how-to-run).
 
 ## License
 
